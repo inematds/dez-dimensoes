@@ -1,0 +1,6 @@
+fonte/
+__pycache__/
+saida/
+guia/assets/_*.log
+CONTINUAR.md
+videos.md

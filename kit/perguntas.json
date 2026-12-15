@@ -1,0 +1,17 @@
+{
+  "titulo": "A escada das 11 perguntas (do zero ao 10)",
+  "aviso": "Metáfora de pensamento inspirada no vídeo das 10 dimensões. Não é física: os degraus 5 a 10 do vídeo não são uma classificação aceita pela ciência.",
+  "perguntas": [
+    {"n": 0, "nome": "Ponto", "pergunta": "Qual é o fato único, em uma frase, sem opinião?", "dica": "Só o que aconteceu ou o que você precisa decidir. Sem adjetivo."},
+    {"n": 1, "nome": "Linha", "pergunta": "Qual é a sequência: o que levou a isso e o que vem logo depois?", "dica": "Causa e efeito em fila, como uma linha do tempo curta."},
+    {"n": 2, "nome": "Plano", "pergunta": "Quais duas coisas puxam em direções opostas?", "dica": "O trade-off: por exemplo dinheiro × tempo, segurança × liberdade."},
+    {"n": 3, "nome": "Volume", "pergunta": "Qual é o contexto ao redor: pessoas, dinheiro, regras, espaço?", "dica": "A profundidade que a linha e o plano não mostram."},
+    {"n": 4, "nome": "Tempo", "pergunta": "Como isso muda em 1 semana, 1 ano e 5 anos? O que não volta?", "dica": "O tempo só corre para um lado: o que é irreversível?"},
+    {"n": 5, "nome": "Escolhas", "pergunta": "Quais são 2 ou 3 caminhos possíveis e o que cada um abre ou fecha?", "dica": "A árvore de decisões: cada galho é uma escolha."},
+    {"n": 6, "nome": "Versões", "pergunta": "Como seria cada caminho vivido por inteiro, lado a lado?", "dica": "Compare os cenários em uma tabela: ganhos, perdas, risco."},
+    {"n": 7, "nome": "Regras", "pergunta": "Que regras você está tratando como lei e poderiam ser outras?", "dica": "Suposições: \"tenho que\", \"não dá\", \"sempre foi assim\"."},
+    {"n": 8, "nome": "Conexões", "pergunta": "Como essas decisões e regras se influenciam entre si?", "dica": "Efeitos em cadeia: o que uma escolha muda nas outras."},
+    {"n": 9, "nome": "Criador", "pergunta": "Se você desenhasse o sistema inteiro do zero, o que escreveria?", "dica": "O que você quer de verdade, sem as limitações atuais."},
+    {"n": 10, "nome": "De volta ao ponto", "pergunta": "Qual é o único próximo passo, para as próximas 24 horas?", "dica": "Tudo colapsa num ponto: uma ação pequena, concreta e verificável."}
+  ]
+}
