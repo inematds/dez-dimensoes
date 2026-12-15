@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dez Dimensões — a escada das 11 perguntas para decidir, sem confundir física com metáfora</title>
+<meta name="description" content="O vídeo das 10 dimensões mistura física medida e história. Este kit grátis separa as duas e transforma a escada em 11 perguntas para pensar uma decisão da sua vida.">
+<meta property="og:title" content="Você decide vendo pouco. A escada das 11 perguntas mostra o resto.">
+<meta property="og:description" content="De 0 a 4 dimensões é física medida; de 5 a 10 é metáfora. A escada vira 11 perguntas para decidir. Grátis no inema.club.">
+<meta property="og:image" content="https://inematds.github.io/dez-dimensoes/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/dez-dimensoes/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/dez-dimensoes/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/dez-dimensoes/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.dims{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:8px;align-items:end}
+.dims .dm{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.dims .dm i{display:block;border:2px solid var(--amb);box-sizing:border-box}
+.dims .d0{width:12px;height:12px;border-radius:50%;background:var(--amb)}
+.dims .d1{width:44px;height:0;border-width:2px 0 0 0!important}
+.dims .d2{width:38px;height:38px}
+.dims .d3{width:38px;height:38px;box-shadow:8px -8px 0 -2px var(--card),8px -8px 0 0 var(--amb)}
+.dims .d4{border:0!important;font-style:normal;font-size:1.9rem;line-height:1}
+.dims .dm b{font:800 1.05rem Sora,sans-serif;color:var(--amb-t)}
+.dims .dm small{font:500 .74rem Inter,sans-serif;color:var(--mut)}
+.gps{margin-top:14px;font:500 .84rem/1.45 Inter,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.gps b{color:var(--amb-t)}
+.vs{margin-top:6px;font:500 .8rem/1.35 Inter,sans-serif}
+.vs .vs-h{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 6px;font:700 .74rem Sora,sans-serif;text-transform:uppercase;color:var(--mut)}
+.vs .vs-l{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
+.vs .vs-l p{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.vs .vs-l p:first-child{text-decoration:line-through;text-decoration-color:rgba(239,68,68,.7)}
+.vs em{display:inline-block;margin-top:4px;font:700 .66rem Sora,sans-serif;font-style:normal;text-transform:uppercase;color:#f59e0b;border:1px solid currentColor;border-radius:999px;padding:1px 7px}
+.vs em.x{color:#ef4444}.vs em.ok{color:#22c55e}
+.vs .vs-l:last-child p:first-child{text-decoration:none}
+.escada{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:3px;font:500 .78rem/1.25 Inter,sans-serif}
+.escada li{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:3px 8px}
+.escada li:nth-child(1){margin-left:0}.escada li:nth-child(2){margin-left:3%}.escada li:nth-child(3){margin-left:6%}
+.escada li:nth-child(4){margin-left:9%}.escada li:nth-child(5){margin-left:12%}.escada li:nth-child(6){margin-left:15%}
+.escada li:nth-child(7){margin-left:18%}.escada li:nth-child(8){margin-left:21%}.escada li:nth-child(9){margin-left:24%}
+.escada li:nth-child(10){margin-left:27%}.escada li:nth-child(11){margin-left:30%}
+.escada li b{font:800 .8rem Sora,sans-serif;color:var(--amb-t);margin-right:4px}
+.escada li.cur{border-color:var(--amb)}
+.escada li.fim.on{border-color:var(--amb);background:rgba(226,162,59,.14)}
+@media (max-width:480px){.escada li{margin-left:0!important}.dims .d2,.dims .d3{width:30px;height:30px}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🪜 Dez Dimensões</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">As 3 partes</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Dez Dimensões</span> <span class="esp">a escada das 11 perguntas, sem confundir física com metáfora</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Você decide vendo pouco.</span> <span class="l">A escada faz 11 perguntas.</span> <span class="l">E acha o passo de hoje.</span></span>
+</h1>
+<p class="lead">O vídeo das 10 dimensões viralizou. De 0 a 4 dimensões, ele conta física medida; de 5 a 10, conta uma história que a ciência não confirma. Este kit grátis separa as duas coisas e usa a escada só como metáfora: 11 perguntas, do fato ao próximo passo, para pensar um emprego, uma compra ou a volta aos estudos.</p>
+</div>
+<figure class="f2"><img alt="Banner As 10 dimensões: física de verdade × metáfora para decidir, com uma escada de luz de onze degraus" height="788" src="assets/banner.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar o pedido e começar</a>
+<a class="btn ghost" href="#jeitos">Ver o que é física e o que é metáfora</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e aberto. Roda no seu computador, sem internet e sem conta.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cada ponto de física com fonte e o status: medido, teoria sem confirmação ou metáfora.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>9 de 9 testes do kit passando em 15/12/2026.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Escada de luz que sobe de um ponto: degraus de ponto, linha, quadrado, cubo e relógio, e depois degraus que viram luz" height="733" src="assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+
+
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">Em uma frase</p>
+<p class="frase"><strong>Você quer olhar uma decisão importante por todos os lados antes de agir, e quer saber o que é verdade no vídeo das 10 dimensões.</strong> Este kit gratuito traz três coisas:</p>
+<ul class="tres-j">
+<li>a física: o que o vídeo diz e o que a ciência diz, ponto por ponto, com fonte;</li>
+<li>a escada: 11 perguntas, do "ponto" (o fato) ao "de volta ao ponto" (o próximo passo);</li>
+<li>três exemplos de uso, com casos fictícios: mudar de emprego, comprar um carro, retomar os estudos.</li>
+</ul>
+<p class="mut">A escada é metáfora de pensamento, e o kit diz isso em voz alta. Ela não prova nada sobre o universo.</p>
+<h2 style="margin-top:44px">O que é uma dimensão</h2>
+<p class="sub">Na física e na matemática, dimensão é quantos números você precisa para dizer onde uma coisa está. Num fio, basta um (a distância desde a ponta). Num mapa, dois. Numa sala, três: frente, lado e altura. Somando o tempo, a física de Einstein trata espaço e tempo juntos, com quatro números: o espaço-tempo.</p>
+
+<p class="analogia"><b>Como no dia a dia:</b> marcar um encontro. "Na rua tal" é uma dimensão; "na esquina da rua tal com a rua tal" são duas; "no 5º andar do prédio da esquina", três; "às 15h", quatro. Sem a hora, o encontro não acontece.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quem</p>
+<h2>É para você se…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Mesa com uma carta, uma chave de carro e um caderno com uma escada desenhada à mão" class="quem-img" height="507" loading="lazy" src="assets/quem-decisao.jpg" width="760"/>
+<h3>Você tem uma decisão parada</h3>
+<p>Uma proposta de emprego, uma compra grande, voltar a estudar. Você pensa, pensa, e fica girando nas mesmas duas ou três ideias.</p>
+<p class="usa">Usa: a escada das 11 perguntas</p></article>
+<article class="pub"><img alt="Celular sobre a mesa mostrando uma esfera de luz atravessando um plano de vidro, ao lado de um livro antigo de geometria" class="quem-img" height="507" loading="lazy" src="assets/quem-curioso.jpg" width="760"/>
+<h3>Você viu o vídeo e ficou na dúvida</h3>
+<p>Universos paralelos na 5ª dimensão, tudo colapsando na 10ª. Você quer saber o que disso é ciência medida e o que é história bem contada.</p>
+<p class="usa">Usa: o que o vídeo diz × o que a ciência diz</p></article>
+<article class="pub"><img alt="Lousa de sala de aula com ponto, linha, quadrado e cubo desenhados a giz e um relógio na parede" class="quem-img" height="507" loading="lazy" src="assets/quem-professor.jpg" width="760"/>
+<h3>Você ensina ou conversa com jovens</h3>
+<p>Professor, pai, mãe. O vídeo chegou no celular de alguém e você quer uma tabela simples para separar o fato da fantasia, sem matar a curiosidade.</p>
+<p class="usa">Usa: a tabela da física e as fontes</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner com seis cartões: 0 a 4 física medida, 5 a 10 narrativa, cordas 10 ou 11 sem confirmação, a escada das 11 perguntas, 3 exemplos, kit grátis" height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Como funciona</p>
+<h2>Como a escada analisa uma decisão, em 4 passos</h2>
+<p class="sub">Você escreve; o programa pergunta, organiza e guarda. Leva de 15 a 30 minutos, no seu ritmo.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Você diz qual é a decisão</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Em poucas palavras: "mudar de emprego", "comprar um carro". Pela sua IA, é só dizer isso a ela.</p></div>
+<p class="porque"><span>Por quê</span> Dá nome à análise. O programa usa esse nome no título e no arquivo que grava no fim.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>O programa faz as 11 perguntas, uma por vez</h3></header>
+<div class="quem"><span class="tag prog">O programa</span><p>Começa no degrau 0, "Ponto", e sobe até o 10, "De volta ao ponto". Cada pergunta vem com uma dica curta, como "dinheiro × tempo" no degrau 2.</p></div>
+<p class="porque"><span>Por quê</span> Uma pergunta por vez impede você de pular direto para a conclusão. O valor da escada está no caminho.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>Você responde por escrito</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Uma ou duas frases por pergunta. Se não souber, deixe em branco: o resultado mostra "(em branco)" naquele degrau.</p></div>
+<p class="porque"><span>Por quê</span> Escrito, você vê o que ainda não sabe. O que fica em branco é o que falta descobrir.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>O programa grava a análise</h3></header>
+<div class="quem"><span class="tag prog">O programa</span><p>Grava um arquivo com as 11 respostas e um resumo: o fato e o próximo passo. Se a pergunta 10 ficou vazia, ele avisa que a análise não terminou.</p></div>
+<p class="porque"><span>Por quê</span> Sem próximo passo, pensar não vira ação. O arquivo fica com você para reler ou mostrar a alguém.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">As 3 partes</p>
+<h2>Física medida, narrativa do vídeo e a escada: o que cada parte é</h2>
+<p class="sub">Cada animação abaixo mostra os dados de uma parte. As duas primeiras explicam o vídeo; a terceira é a ferramenta que você usa.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan" data-cena="5"><div class="ctl"><span>De 0 a 4: o que já foi medido</span><button data-btn="" type="button">Pausar</button></div>
+<div class="dims">
+<div class="dm" data-at="1"><i class="d0"></i><b>0</b><small>ponto</small></div>
+<div class="dm" data-at="2"><i class="d1"></i><b>1</b><small>linha</small></div>
+<div class="dm" data-at="3"><i class="d2"></i><b>2</b><small>plano</small></div>
+<div class="dm" data-at="4"><i class="d3"></i><b>3</b><small>volume</small></div>
+<div class="dm" data-at="5"><i class="d4">⏱</i><b>4</b><small>tempo</small></div>
+</div>
+<p class="gps" data-at="5">Relógio do GPS em órbita: <b>+38 µs por dia</b>, corrigido todo dia. Medido.</p>
+</div>
+<div class="jl-txt">
+<p class="num">Parte 1</p>
+<h3>De 0 a 4: física medida</h3>
+<p class="bom">Ponto, linha, plano, volume e tempo: aqui o vídeo acerta.</p>
+<p>Até o volume é geometria de escola. O tempo como quarta dimensão vem da relatividade de Einstein, e ela foi medida: o relógio dos satélites de GPS anda cerca de 38 microssegundos (milionésimos de segundo) por dia mais rápido que o do chão, e o sistema corrige isso; sem a correção, a posição erraria cada vez mais. O "rio de mão única" do vídeo é só imagem.</p>
+<p class="analogia">Como no dia a dia: o GPS do seu celular funciona porque alguém levou o tempo a sério como dimensão.</p>
+<ul class="chips"><li>geometria</li><li>relatividade</li><li>medido no GPS</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>De 5 a 10: o vídeo × a física</span><button data-btn="" type="button">Pausar</button></div>
+<div class="vs">
+<p class="vs-h"><span>O vídeo diz</span><span>A física diz</span></p>
+<div class="vs-l" data-at="1"><p>5ª = universos paralelos</p><p>5ª dimensão de Kaluza-Klein: espacial e enrolada <em>sem confirmação</em></p></div>
+<div class="vs-l" data-at="2"><p>6ª a 9ª = dobrar mundos, multiverso</p><p>nenhuma fonte confiável <em class="x">sem base</em></p></div>
+<div class="vs-l" data-at="3"><p>10ª = tudo colapsa num ponto</p><p>cordas: 10 dimensões; M-teoria: 11 <em>sem confirmação</em></p></div>
+<div class="vs-l" data-at="4"><p>"são modelos teóricos"</p><p>certo: nenhuma dimensão extra foi vista <em class="ok">correto</em></p></div>
+</div>
+</div>
+<div class="jl-txt">
+<p class="num">Parte 2</p>
+<h3>De 5 a 10: narrativa do vídeo</h3>
+<p class="bom">A física fala em mais dimensões, mas não nessas.</p>
+<p>Na teoria das cordas (a ideia de que as partículas seriam cordas minúsculas vibrando), o universo teria 10 dimensões; numa versão maior, a M-teoria, 11. As que não vemos estariam enroladas, pequenas demais para perceber. É matemática consistente, sem nenhuma confirmação em experimento. Já "universos paralelos na 5ª" e "colapso na 10ª" não aparecem em nenhuma fonte confiável: são a história do vídeo.</p>
+<p class="analogia">Como no dia a dia: um filme "baseado em fatos reais". O começo aconteceu; o resto foi roteiro.</p>
+<ul class="chips"><li>teoria das cordas</li><li>sem confirmação</li><li>metáfora do vídeo</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="11" data-ms="420"><div class="ctl"><span>A escada, degrau por degrau</span><button data-btn="" type="button">Pausar</button></div>
+<ol class="escada">
+<li data-at="1"><b>0</b> Ponto: o fato</li>
+<li data-at="2"><b>1</b> Linha: a sequência</li>
+<li data-at="3"><b>2</b> Plano: o que puxa para lados opostos</li>
+<li data-at="4"><b>3</b> Volume: o contexto</li>
+<li data-at="5"><b>4</b> Tempo: o que não volta</li>
+<li data-at="6"><b>5</b> Escolhas: 2 ou 3 caminhos</li>
+<li data-at="7"><b>6</b> Versões: lado a lado</li>
+<li data-at="8"><b>7</b> Regras: o que você trata como lei</li>
+<li data-at="9"><b>8</b> Conexões: efeitos em cadeia</li>
+<li data-at="10"><b>9</b> Criador: o que você quer de verdade</li>
+<li data-at="11" class="fim"><b>10</b> De volta ao ponto: o passo de 24 h</li>
+</ol>
+</div>
+<div class="jl-txt">
+<p class="num">Parte 3</p>
+<h3>A escada das 11 perguntas</h3>
+<p class="bom">A ferramenta: cada "dimensão" vira uma pergunta sobre a sua decisão.</p>
+<p>A imagem do vídeo, subir de um ponto até tudo voltar a um ponto, vira um roteiro de pensamento. Os degraus 0 a 4 olham o fato, a sequência, o conflito, o contexto e o tempo. Os degraus 5 a 9 abrem os caminhos, comparam, questionam as regras que você aceitou e perguntam o que você quer. O 10 fecha tudo num passo pequeno para as próximas 24 horas.</p>
+<p class="analogia">Como no dia a dia: o checklist do piloto. Ele não voa o avião, mas impede que você esqueça um item importante.</p>
+<ul class="chips"><li>11 perguntas</li><li>uma por vez</li><li>termina numa ação</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>De 0 a 4</th><th>De 5 a 10</th><th>A escada</th></tr></thead>
+<tbody>
+<tr><th>O que é</th><td>ponto, linha, plano, volume e tempo</td><td>paralelos, multiverso, colapso (no vídeo)</td><td>11 perguntas para uma decisão</td></tr>
+<tr><th>Status</th><td>física estabelecida e medida</td><td>narrativa; na física, cordas 10D e 11D sem confirmação</td><td>metáfora de pensamento, dita como metáfora</td></tr>
+<tr><th>Prova</th><td>GPS, relógios atômicos</td><td>nenhuma dimensão extra observada</td><td>9 testes do programa</td></tr>
+<tr><th>Para que serve aqui</th><td>entender o vídeo</td><td>não confundir história com ciência</td><td>pensar e decidir</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Questões importantes</p>
+<h2>Duas perguntas antes de usar</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span> Então o vídeo das 10 dimensões é mentira?</h3>
+<p class="sub">Não inteiro. A primeira metade é física; a segunda é uma história. O problema é que ele conta as duas no mesmo tom.</p>
+<div class="duas">
+<div class="bloco">
+<h3>O que tem base</h3>
+<ul class="lista sim">
+<li><div><strong>De 0 a 4 dimensões</strong><span>geometria e relatividade, com o tempo mais lento medido em satélites e em relógios atômicos.</span></div></li>
+<li><div><strong>Existem teorias com 10 e 11 dimensões</strong><span>a das cordas e a M-teoria. São hipóteses: nenhum experimento as confirmou até hoje.</span></div></li>
+<li><div><strong>O aviso de que são "modelos teóricos"</strong><span>o vídeo diz isso, e está certo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que não tem base</h3>
+<ul class="lista">
+<li><div><strong>5ª dimensão = universos paralelos</strong><span>a 5ª dimensão da física (Kaluza-Klein, 1921) é espacial e serve para unir forças, sem relação com "paralelos".</span></div></li>
+<li><div><strong>6ª a 9ª como níveis de multiverso</strong><span>não achamos nenhuma fonte confiável que numere assim.</span></div></li>
+<li><div><strong>10ª = tudo colapsa num ponto</strong><span>na teoria das cordas não existe esse "colapso".</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> um professor que começa com a matéria da prova e termina contando uma lenda, sem mudar a voz. Este kit muda a voz: diz em cada ponto se é medido, teoria ou metáfora.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span> Uma metáfora de física serve para decidir a vida?</h3>
+<p class="sub">Serve como roteiro de perguntas, não como prova. O que ajuda é a ordem: do fato ao próximo passo, sem pular o meio.</p>
+<div class="duas">
+<div class="bloco">
+<h3>O que a escada faz</h3>
+<ul class="lista sim">
+<li><div><strong>Obriga a olhar o que você pulava</strong><span>o contexto, o tempo, os outros caminhos e as regras que você trata como lei.</span></div></li>
+<li><div><strong>Separa o que volta do que não volta</strong><span>no degrau 4: como isso muda em 1 semana, 1 ano e 5 anos?</span></div></li>
+<li><div><strong>Termina numa ação</strong><span>no exemplo fictício de emprego: "pedir o contrato por escrito e marcar 20 minutos com o chefe, hoje até as 18h".</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que ela não faz</h3>
+<ul class="lista">
+<li><div><strong>Prever o futuro</strong><span>ela organiza o que você já sabe; não adivinha.</span></div></li>
+<li><div><strong>Dizer qual caminho é o certo</strong><span>a decisão continua sendo sua.</span></div></li>
+<li><div><strong>Substituir um profissional</strong><span>em saúde, dinheiro grande ou segurança, use a escada para organizar e depois consulte quem entende.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> a lista de compras não escolhe o jantar, mas faz você sair do mercado sem esquecer nada.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de começar</p>
+<h2>O que você precisa ter, e o que o kit não promete</h2>
+<p class="sub"><strong>Só quer ler?</strong> A tabela da física e os exemplos abrem direto no navegador, sem instalar nada (veja <a href="#comecar">Na prática</a>).</p>
+<div class="duas">
+<div class="bloco">
+<h3>Você precisa de</h3>
+<ul class="lista sim">
+<li><div><strong>Um computador com Python 3.</strong><span>Python é a linguagem em que o programa da escada foi escrito. Quase sempre já vem no Linux e no Mac; no Windows pode ser preciso instalar, e a sua IA faz isso com o seu sim.</span></div></li>
+<li><div><strong>O Claude Code ou o Codex, para o jeito mais fácil.</strong><span>São IAs que mexem em arquivos e rodam programas no seu computador, sempre pedindo licença. Testado em Linux, com Python 3.12, em 15/12/2026.</span></div></li>
+<li><div><strong>De 15 a 30 minutos e uma decisão real.</strong><span>Sem internet na hora de usar, sem conta, sem serviço pago. O kit é grátis.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O kit não promete</h3>
+<ul class="lista">
+<li><div><strong>Dizer o que fazer.</strong><span>A escada pergunta; quem responde e decide é você.</span></div></li>
+<li><div><strong>Ensinar física avançada.</strong><span>A tabela separa fato de história com fonte; para ir fundo, siga os links dela.</span></div></li>
+<li><div><strong>Ter lido todas as fontes.</strong><span>Algumas vêm da Wikipédia, e a pesquisa diz quais não pôde abrir (Britannica, Scientific American).</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Na prática</p>
+<h2>Para começar, cole este pedido na sua IA</h2>
+<ol class="tres">
+<li><p>Abra o Claude Code ou o Codex numa pasta sua.</p></li>
+<li><p>Cole o pedido. A IA lê o kit e explica, em linguagem simples, o que é física e o que é metáfora.</p></li>
+<li><p>Diga sim e conte a sua decisão. A IA faz as 11 perguntas, uma por vez, e no fim grava a sua análise com o próximo passo.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>O texto é para a IA. Você não precisa entender, só copiar.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
+</div>
+<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/dez-dimensoes (o README, o fisica.md, o metodo.md e a pasta kit). Me explique em linguagem simples, em 5 linhas, o que no vídeo das 10 dimensões é física medida e o que é metáfora. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois, pergunte qual decisão eu quero analisar e me faça as 11 perguntas da escada, uma por vez, com a dica de cada uma, esperando a minha resposta. No fim, grave a análise com o programa do kit, usando as minhas 11 respostas, e me mostre o resumo e o próximo passo. Não decida por mim e não invente respostas.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Leia <a href="https://github.com/inematds/dez-dimensoes/blob/main/fisica.md" target="_blank" rel="noopener">o vídeo × a ciência</a>, <a href="https://github.com/inematds/dez-dimensoes/blob/main/metodo.md" target="_blank" rel="noopener">as 11 perguntas</a> e <a href="https://github.com/inematds/dez-dimensoes/blob/main/exemplos/mudar-de-emprego.md" target="_blank" rel="noopener">um exemplo pronto</a>. Dá para responder no papel.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é um programa pequeno em Python. O repositório é <a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">github.com/inematds/dez-dimensoes</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos, os arquivos e os testes estão no <a href="https://github.com/inematds/dez-dimensoes/blob/main/README.md" target="_blank" rel="noopener">README</a>.</p></div>
+</div>
+</div></div></section>
+
+<!-- VIDEO: explicavideo dez-dimensoes -->
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Conferido nas fontes e nos testes</h2>
+<div class="numeros">
+<div class="numero"><b>38 µs</b><span>por dia é quanto o relógio de um satélite de GPS adianta em relação ao chão, pela relatividade; o sistema corrige (Ohio State, citando Ashby, 2002).</span></div>
+<div class="numero"><b>−59 ns</b><span>foi o atraso medido em 1971 em relógios atômicos que deram a volta ao mundo de avião para o leste (Hafele-Keating; previsto: −40 ± 23 ns).</span></div>
+<div class="numero"><b>0</b><span>dimensões extras observadas até hoje: nem no acelerador LHC nem em testes da gravidade em distâncias menores que 1 milímetro (CERN Courier, 2017).</span></div>
+<div class="numero"><b>9 de 9</b><span>testes do programa passando em 15/12/2026: as 11 perguntas, o aviso de "não é física", resposta em branco, falta do próximo passo e gravação do arquivo.</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">Fontes, com links e o que foi lido de verdade: <a href="https://github.com/inematds/dez-dimensoes/blob/main/pesquisa.md" target="_blank" rel="noopener">pesquisa.md</a> (acesso em 15/12/2026).</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Perguntas</p>
+<h2>Perguntas antes de começar</h2>
+<div class="faq">
+<details><summary>Preciso programar?</summary><p>Não. A sua IA roda o programa por você. Se preferir sem computador, as 11 perguntas funcionam no papel: estão no link "as 11 perguntas", em Na prática.</p></details>
+<details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto. O programa não usa internet nem serviço pago. Se você usar a IA para rodar, ela trabalha pela sua assinatura do Claude ou do Codex.</p></details>
+<details><summary>Então existem 10 dimensões ou não?</summary><p>Ninguém sabe. Medidas, temos quatro (três de espaço e o tempo). A teoria das cordas precisa de 10, e a M-teoria de 11, mas nenhum experimento confirmou dimensões extras até hoje.</p></details>
+<details><summary>Os exemplos são de pessoas reais?</summary><p>Não. Os três exemplos (emprego, carro, estudos) são casos fictícios, escritos para mostrar o uso, e foram gravados pelo próprio programa.</p></details>
+<details><summary>Minhas respostas vão para algum lugar?</summary><p>O programa grava a análise só no seu computador, numa pasta chamada saida. Se você usar uma IA, o que você digitar passa por ela, como em qualquer conversa.</p></details>
+<details><summary>Posso usar com a minha turma?</summary><p>Pode. A tabela do vídeo × a ciência é boa para conversar sobre como checar o que se vê na internet, e a escada funciona como exercício escrito.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Qual decisão você está olhando só pela metade?</h2>
+<p>O kit Dez Dimensões é grátis no inema.club, direto na internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
+<p class="tresv"><a href="https://github.com/inematds/dez-dimensoes/blob/main/fisica.md" target="_blank" rel="noopener">O vídeo × a ciência</a><a href="https://github.com/inematds/dez-dimensoes/blob/main/metodo.md" target="_blank" rel="noopener">As 11 perguntas</a><a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">O kit no GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé">
+    <span>Dez Dimensões · kit do INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema escuro", "copiado": "Copiado", "avisoCopiado": "Pedido copiado.", "selecione": "Selecione o texto e copie", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='dez-dimensoes-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

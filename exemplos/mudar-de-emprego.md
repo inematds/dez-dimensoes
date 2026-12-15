@@ -1,5 +1,7 @@
 # Escada das 11 perguntas: Mudar de emprego
 
+> **Caso fictício, ilustrativo:** pessoa e números inventados para mostrar o uso. Gravado pelo kit a partir de `_respostas/`.
+
 Data: 2026-12-15
 
 > Metáfora de pensamento inspirada no vídeo das 10 dimensões. Não é física: os degraus 5 a 10 do vídeo não são uma classificação aceita pela ciência.
