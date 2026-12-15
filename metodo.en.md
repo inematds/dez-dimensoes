@@ -26,7 +26,7 @@ Almost every bad decision comes from looking at it in too few dimensions: just t
 
 ## Rules for using the ladder
 
-1. **Answer in writing**, one question at a time. Unanswered questions appear as “(blank)” in the output.
+1. **Answer in writing**, one question at a time. Unanswered questions appear as “(em branco)” (Portuguese for “blank”) in the program’s output.
 2. **You’re only done once you have a next step.** Question 10 must have an answer. The kit flags it if you leave it blank.
 3. **Don’t skip to question 10.** The value comes from working through the ladder.
 4. **High-stakes decisions** about health, large sums of money, or safety call for professional advice. Use the ladder to organize your thoughts, then consult a professional.
