@@ -24,7 +24,7 @@ Leia o repositório https://github.com/inematds/dez-dimensoes (o README, o fisic
 
 ## Conteúdo
 - [`fisica.md`](fisica.md): o que o vídeo diz × o que a ciência diz, com o status de cada ponto (medido, teoria sem confirmação, metáfora).
-- [`metodo.md`](metodo.md): a escada das 11 perguntas e as regras de uso.
+- [`metodo.md`](metodo.md): a escada das 11 perguntas e as regras de uso (em inglês: [`metodo.en.md`](metodo.en.md); em espanhol: [`metodo.es.md`](metodo.es.md)).
 - [`kit/dimensoes.py`](kit/dimensoes.py) e [`kit/perguntas.json`](kit/perguntas.json): o programa que pergunta e grava a análise.
 - [`exemplos/`](exemplos/): 3 usos na vida, com **casos fictícios** (mudar de emprego, comprar um carro, retomar os estudos), gravados pelo kit.
 - [`pesquisa.md`](pesquisa.md): as fontes, marcadas com [lido] ou [resumo de busca].

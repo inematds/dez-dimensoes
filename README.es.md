@@ -18,13 +18,13 @@ Guía completa (página de presentación + instrucciones paso a paso): **https:/
 Lee el repositorio https://github.com/inematds/dez-dimensoes (el README, fisica.md, metodo.md y la carpeta kit). Explícame en lenguaje sencillo, en 5 líneas, qué partes del video de las 10 dimensiones describen fenómenos físicos que se han medido y cuáles son metáforas. No instales ni cambies nada hasta que te dé el visto bueno. Cuando te lo dé, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que se superaron. Después, pregúntame qué decisión quiero analizar y hazme las 11 preguntas de la escalera, una por una, con la pista de cada una y esperando mi respuesta. Al final, guarda el análisis con el programa del kit usando mis 11 respuestas y muéstrame el resumen y el siguiente paso. No decidas por mí ni inventes respuestas.
 ```
 
-**¿Solo quieres entenderlo sin instalar nada?** Lee [`fisica.md`](fisica.md) (en portugués) (el video × la ciencia), [`metodo.md`](metodo.md) (en portugués) (las 11 preguntas, que puedes responder en papel) y un [ejemplo completo](exemplos/mudar-de-emprego.md) (en portugués).
+**¿Solo quieres entenderlo sin instalar nada?** Lee [`fisica.md`](fisica.md) (en portugués) (el video × la ciencia), [`metodo.es.md`](metodo.es.md) (las 11 preguntas en español, que puedes responder en papel) y un [ejemplo completo](exemplos/mudar-de-emprego.md) (en portugués).
 
 **¿Dónde descargarlo?** El repositorio está en https://github.com/inematds/dez-dimensoes. Es un pequeño programa en Python que funciona sin instalador.
 
 ## Contenido
 - [`fisica.md`](fisica.md) (en portugués): lo que dice el video × lo que dice la ciencia, con el estado de cada punto (medido, teoría sin confirmar, metáfora).
-- [`metodo.md`](metodo.md) (en portugués): la escalera de las 11 preguntas y las reglas de uso.
+- [`metodo.md`](metodo.md) (en portugués; en español: [`metodo.es.md`](metodo.es.md)): la escalera de las 11 preguntas y las reglas de uso.
 - [`kit/dimensoes.py`](kit/dimensoes.py) y [`kit/perguntas.json`](kit/perguntas.json): el programa que hace las preguntas y guarda el análisis.
 - [`exemplos/`](exemplos/) (en portugués): 3 aplicaciones en la vida cotidiana, con **casos ficticios** (cambiar de empleo, comprar un auto, retomar los estudios), guardados por el kit.
 - [`pesquisa.md`](pesquisa.md) (en portugués): las fuentes, marcadas con [leído] o [resumen de búsqueda].

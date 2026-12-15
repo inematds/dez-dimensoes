@@ -18,13 +18,13 @@ Complete guide (landing page + step-by-step instructions) **https://inematds.git
 Read the repository at https://github.com/inematds/dez-dimensoes (the README, fisica.md, metodo.md, and the kit folder). Explain in plain language, in 5 lines, which parts of the video about the 10 dimensions are backed by physics measurements and which parts are metaphor. Don’t install or change anything until I say yes. Once I say yes, download the kit into one of my folders, run the tests, and show me that they passed. Then ask me what decision I want to analyze and take me through the 11 questions on the ladder, one at a time. Give me the tip for each question and wait for my answer before moving on. At the end, use the kit’s program to save the analysis with my 11 answers, then show me the summary and the next step. Don’t make the decision for me or invent answers.
 ```
 
-**Just want to understand it without installing anything?** Read [`fisica.md`](fisica.md) (in Portuguese) (the video and the science), [`metodo.md`](metodo.md) (in Portuguese) (the 11 questions, which you can answer on paper), and a [worked example](exemplos/mudar-de-emprego.md) (in Portuguese).
+**Just want to understand it without installing anything?** Read [`fisica.md`](fisica.md) (in Portuguese) (the video and the science), [`metodo.en.md`](metodo.en.md) (the 11 questions in English, which you can answer on paper), and a [worked example](exemplos/mudar-de-emprego.md) (in Portuguese).
 
 **Where can I download it?** It’s a small Python program with no installer. The repository is at https://github.com/inematds/dez-dimensoes.
 
 ## Contents
 - [`fisica.md`](fisica.md) (in Portuguese) covers what the video says and what the science says, with the status of each point (measured, unconfirmed theory, or metaphor).
-- [`metodo.md`](metodo.md) (in Portuguese) lays out the ladder of 11 questions and how to use it.
+- [`metodo.md`](metodo.md) (in Portuguese; English: [`metodo.en.md`](metodo.en.md)) lays out the ladder of 11 questions and how to use it.
 - [`kit/dimensoes.py`](kit/dimensoes.py) and [`kit/perguntas.json`](kit/perguntas.json) make up the program that asks the questions and saves the analysis.
 - [`exemplos/`](exemplos/) (in Portuguese) contains 3 everyday applications with **fictional cases** (changing jobs, buying a car, and going back to school), saved by the kit.
 - [`pesquisa.md`](pesquisa.md) (in Portuguese) lists the sources, marked [read] or [search summary].
