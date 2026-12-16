@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dez Dimensões — a escada das 11 perguntas para decidir, sem confundir física com metáfora</title>
-<meta name="description" content="O vídeo das 10 dimensões mistura física medida e história. Este kit grátis separa as duas e transforma a escada em 11 perguntas para pensar uma decisão da sua vida.">
-<meta property="og:title" content="Você decide vendo pouco. A escada das 11 perguntas mostra o resto.">
-<meta property="og:description" content="De 0 a 4 dimensões é física medida; de 5 a 10, narrativa do vídeo. A escada inteira, de 0 a 10, vira 11 perguntas para decidir. Grátis no inema.club.">
+<title>Dez Dimensões — o vídeo das 10 dimensões, uma por uma: certo ou errado</title>
+<meta name="description" content="O vídeo das 10 dimensões diz 10 e conta 11. Veja cada dimensão com animação e o selo certo ou errado, e embaixo por que cada erro está errado, com fonte.">
+<meta property="og:title" content="O vídeo diz 10 dimensões e conta 11. Só 5 têm base.">
+<meta property="og:description" content="As 11 dimensões do vídeo popular, uma por uma, com animação e o selo certo ou errado. Do 0 ao 4 é ciência; do 5 ao 10, história. Grátis no inema.club.">
 <meta property="og:image" content="https://inematds.github.io/dez-dimensoes/guia/assets/banner.jpg">
 <link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/dez-dimensoes/guia/">
 <link rel="alternate" hreflang="en" href="https://inematds.github.io/dez-dimensoes/guia/en/">
@@ -280,296 +280,475 @@
   .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
 
 /* só as cenas deste guia */
-.dims{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:8px;align-items:end}
-.dims .dm{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
-.dims .dm i{display:block;border:2px solid var(--amb);box-sizing:border-box}
-.dims .d0{width:12px;height:12px;border-radius:50%;background:var(--amb)}
-.dims .d1{width:44px;height:0;border-width:2px 0 0 0!important}
-.dims .d2{width:38px;height:38px}
-.dims .d3{width:38px;height:38px;box-shadow:8px -8px 0 -2px var(--card),8px -8px 0 0 var(--amb)}
-.dims .d4{border:0!important;font-style:normal;font-size:1.9rem;line-height:1}
-.dims .dm b{font:800 1.05rem Sora,sans-serif;color:var(--amb-t)}
-.dims .dm small{font:500 .74rem Inter,sans-serif;color:var(--mut)}
-.gps{margin-top:14px;font:500 .84rem/1.45 Inter,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
-.gps b{color:var(--amb-t)}
-.vs{margin-top:6px;font:500 .8rem/1.35 Inter,sans-serif}
-.vs .vs-h{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 6px;font:700 .74rem Sora,sans-serif;text-transform:uppercase;color:var(--mut)}
-.vs .vs-l{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
-.vs .vs-l p{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
-.vs .vs-l p:first-child{text-decoration:line-through;text-decoration-color:rgba(239,68,68,.7)}
-.vs em{display:inline-block;margin-top:4px;font:700 .66rem Sora,sans-serif;font-style:normal;text-transform:uppercase;color:#f59e0b;border:1px solid currentColor;border-radius:999px;padding:1px 7px}
-.vs em.x{color:#ef4444}.vs em.ok{color:#22c55e}
-.vs .vs-l:last-child p:first-child{text-decoration:none}
-.escada{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:3px;font:500 .78rem/1.25 Inter,sans-serif}
-.escada li{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:3px 8px}
-.escada li:nth-child(1){margin-left:0}.escada li:nth-child(2){margin-left:3%}.escada li:nth-child(3){margin-left:6%}
-.escada li:nth-child(4){margin-left:9%}.escada li:nth-child(5){margin-left:12%}.escada li:nth-child(6){margin-left:15%}
-.escada li:nth-child(7){margin-left:18%}.escada li:nth-child(8){margin-left:21%}.escada li:nth-child(9){margin-left:24%}
-.escada li:nth-child(10){margin-left:27%}.escada li:nth-child(11){margin-left:30%}
-.escada li b{font:800 .8rem Sora,sans-serif;color:var(--amb-t);margin-right:4px}
-.escada li.cur{border-color:var(--amb)}
-.escada li.fim.on{border-color:var(--amb);background:rgba(226,162,59,.14)}
-@media (max-width:480px){.escada li{margin-left:0!important}.dims .d2,.dims .d3{width:30px;height:30px}}
+.cn{position:relative;height:150px;margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.cn .rot{position:absolute;left:8px;right:8px;text-align:center;font:500 .8rem/1.3 Inter,sans-serif;color:var(--mut);opacity:0;transition:opacity .5s}
+.cn .rot.on{opacity:1}
+.cn .r-c{top:96px}.cn .r-b{bottom:22px}.cn .r-b2{bottom:4px;color:#16a34a;font-weight:700}
+.selo{margin:10px 0 0;font:800 .95rem Sora,sans-serif;opacity:0;transform:scale(.85);transition:opacity .4s,transform .4s}
+.selo.on{opacity:1;transform:none}
+.selo.ok{color:#16a34a}.selo.x{color:#dc2626}
+.sel{display:inline-block;font:800 .76rem Sora,sans-serif;border-radius:999px;padding:2px 10px;margin-right:6px;vertical-align:1px}
+.sel.ok{background:rgba(34,197,94,.15);color:#16a34a}.sel.x{background:rgba(239,68,68,.15);color:#dc2626}
+/* 0 e 1 */
+.c0 .pt,.c1 .pt{position:absolute;top:66px;width:14px;height:14px;border-radius:50%;background:var(--amb);transition:transform .5s}
+.c0 .pt{left:calc(50% - 7px);transform:scale(0)}
+.c0 .pt.on{transform:scale(1);box-shadow:0 0 0 10px rgba(250,204,21,.15)}
+.c1 .pt{left:12%}
+.c1 .ln{position:absolute;left:calc(12% + 7px);top:72px;height:3px;width:0;background:var(--amb);transition:width 1s}
+.c1 .ln.on{width:74%}
+/* 2 */
+.c2 .sq{position:absolute;left:calc(50% - 60px);width:120px;top:62px;height:3px;background:var(--amb);border:0;transition:all 1s}
+.c2 .sq.on{top:18px;height:84px;background:rgba(250,204,21,.16);outline:2px solid var(--amb)}
+/* 3 */
+.c3 .f,.c3 .b{position:absolute;width:70px;height:70px;border:2px solid var(--amb);transition:all .7s}
+.c3 .f{left:calc(50% - 50px);top:52px;background:rgba(250,204,21,.06)}
+.c3 .f.on{background:rgba(250,204,21,.16)}
+.c3 .b{left:calc(50% - 26px);top:28px;opacity:0}
+.c3 .b.on{opacity:.8}
+.c3 .ar i{position:absolute;width:34px;height:2px;background:var(--amb);transform-origin:0 50%;transform:rotate(-45deg) scaleX(0);transition:transform .6s}
+.c3 .ar.on i{transform:rotate(-45deg) scaleX(1)}
+.c3 .e1{left:calc(50% - 49px);top:53px}.c3 .e2{left:calc(50% + 21px);top:53px}
+.c3 .e3{left:calc(50% - 49px);top:123px}.c3 .e4{left:calc(50% + 21px);top:123px}
+/* 4 */
+.c4 .rl{position:absolute;top:14px;width:62px;height:62px;border:3px solid var(--amb);border-radius:50%}
+.c4 .r1{left:calc(30% - 31px)}.c4 .r2{left:calc(70% - 31px)}
+.c4 .rl i{position:absolute;left:50%;top:6px;width:2px;height:25px;margin-left:-1px;background:currentColor;transform-origin:50% 100%;animation:dz-gira 6s linear infinite}
+.c4 .r2 i{animation-duration:5.6s}
+.c4 .rl small{position:absolute;top:66px;left:-40px;right:-40px;text-align:center;font:500 .72rem Inter,sans-serif;color:var(--mut)}
+@keyframes dz-gira{to{transform:rotate(360deg)}}
+/* 5 e 8 (desenho) */
+.c5 svg,.c8 svg{width:100%;height:100%}
+.c5 path,.c8 path{fill:none;stroke:var(--amb);stroke-width:3;stroke-linecap:round;stroke-dasharray:400;stroke-dashoffset:400;transition:stroke-dashoffset 1s}
+.c5 path.on,.c8 path.on{stroke-dashoffset:0}
+.c5 text{font:600 12px Inter,sans-serif;fill:var(--mut);opacity:0;transition:opacity .5s}
+.c5 text.on{opacity:1}
+.c8 g circle{fill:var(--amb);opacity:0;transition:opacity .5s}
+.c8 g.on circle{opacity:1}
+/* 6 */
+.c6 .junta{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;gap:14px}
+.c6 .v{display:inline-block;padding:18px 10px;border:2px solid var(--amb);border-radius:10px;font:700 .78rem Sora,sans-serif;background:var(--card);opacity:0;transition:all .7s}
+.c6 .v.on{opacity:1}
+.c6 .junta.on .v1{transform:translateX(22px) rotate(-6deg)}
+.c6 .junta.on .v3{transform:translateX(-22px) rotate(6deg)}
+.c6 .v2{position:relative;z-index:2}
+/* 7 */
+.c7 .est{position:absolute;left:0;right:0;top:14px;display:flex;justify-content:center;align-items:flex-end;gap:8px;height:84px;border-bottom:3px solid var(--line)}
+.c7 .lv{display:block;width:24px;border-radius:3px 3px 0 0;transform:scaleY(0);transform-origin:bottom;transition:transform .5s}
+.c7 .lv.on{transform:scaleY(1)}
+.c7 .l1{height:70px;background:#3b82f6}.c7 .l2{height:58px;background:#a855f7}.c7 .l3{height:78px;background:#22c55e}
+.c7 .l4{height:64px;background:#ef4444}.c7 .l5{height:72px;background:var(--amb)}
+/* 9 */
+.c9 .folha{position:absolute;left:calc(50% - 60px);top:14px;width:120px;height:84px;perspective:500px}
+.c9 .folha i{position:absolute;left:0;width:120px;height:42px;border:2px solid var(--amb);background:rgba(250,204,21,.12)}
+.c9 .baixo{top:42px}
+.c9 .cima{top:0;transform-origin:50% 100%;transition:transform 1.1s}
+.c9 .cima.on{transform:rotateX(-170deg)}
+/* 10 */
+.c10 .col-p i{position:absolute;left:calc(50% - 5px);top:55px;width:10px;height:10px;border-radius:50%;background:var(--amb);transform:translate(var(--x),var(--y));transition:transform 1.2s}
+.c10 .col-p.on i{transform:translate(0,0)}
+/* contêineres que só mudam de forma: sempre visíveis */
+.scan .c6 .junta,.scan .c10 .col-p,.scan .c9 .cima{opacity:1}
+@media (prefers-reduced-motion:reduce){.c4 .rl i{animation:none}}
+@media (max-width:480px){.c6 .v{padding:14px 6px;font-size:.7rem}}
+@media (max-width:560px){
+ #jeitos .tabela-wrap{overflow:visible;background:none}
+ #jeitos .tabela-wrap::before,#jeitos .tabela-wrap::after{display:none}
+ #jeitos .tabela,#jeitos .tabela tbody,#jeitos .tabela tr,#jeitos .tabela td,#jeitos .tabela th{display:block;width:auto;min-width:0}
+ #jeitos .tabela{min-width:0!important}
+ #jeitos .tabela thead{display:none}
+ #jeitos .tabela tr{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-bottom:8px}
+ #jeitos .tabela th,#jeitos .tabela td{border:0;padding:2px 0}
+ #jeitos .tabela td:nth-child(3){font-weight:700}
+ #jeitos .tabela td:nth-child(4){color:var(--mut)}
+}
 </style>
 </head>
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="#top">🪜 Dez Dimensões</a>
+    <a class="logo" href="#top">🌌 Dez Dimensões</a>
     <span class="sep" aria-hidden="true">|</span>
     <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Seções"><a href="#jeitos">As 3 partes</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">As 11 dimensões</a><a href="#importantes">O que está errado</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 </div></div>
 
 <header class="hero" id="top"><div class="wrap">
 <div class="h-top">
 <h1>
-<span class="marcao"><span class="nm">Dez Dimensões</span> <span class="esp">a escada das 11 perguntas, sem confundir física com metáfora</span></span><span class="vh">: </span>
-<span class="manchete"><span class="l">Você decide vendo pouco.</span> <span class="l">A escada faz 11 perguntas.</span> <span class="l">E acha o passo de hoje.</span></span>
+<span class="marcao"><span class="nm">Dez Dimensões</span> <span class="esp">o vídeo, uma por uma: certo ou errado</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">O vídeo diz 10 dimensões.</span> <span class="l">Mas conta onze.</span> <span class="l">Só cinco têm base.</span></span>
 </h1>
-<p class="lead">O vídeo das 10 dimensões viralizou. De 0 a 4 dimensões, ele conta geometria e física medida; de 5 a 10, conta uma história que a ciência não confirma. Este kit grátis separa as duas coisas e usa a escada só como metáfora: 11 perguntas, do fato ao próximo passo, para pensar um emprego, uma compra ou a volta aos estudos.</p>
+<p class="lead">O vídeo das 10 dimensões viralizou e já erra a conta: vai do 0 ao 10. Aqui você vê as 11, uma por uma, com uma animação e o selo ao lado: certo ou errado. Do 0 ao 4 é geometria e física medida; do 5 ao 10 é história. Embaixo, o porquê de cada erro.</p>
 </div>
-<figure class="f2"><img alt="Banner As 10 dimensões: física de verdade × metáfora para decidir, com uma escada de luz de onze degraus" height="788" src="assets/banner.jpg" width="1400"/></figure>
+<figure class="f2"><img alt="Banner As 10 dimensões: o vídeo, uma por uma, certo ou errado" height="788" src="assets/banner.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
-<a class="btn" href="#comecar">Copiar o pedido e começar</a>
-<a class="btn ghost" href="#jeitos">Ver o que é física e o que é metáfora</a>
+<a class="btn" href="#jeitos">Ver as 11, uma por uma</a>
+<a class="btn ghost" href="#comecar">Copiar o pedido para a sua IA</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e aberto. O programa roda sem internet e sem conta; o jeito mais fácil usa a sua IA (Claude Code ou Codex).</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cada ponto de física com fonte e o status: medido, teoria sem confirmação ou metáfora.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>9 de 9 testes do kit passando em 15/12/2026.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. É só ler: uns 10 minutos, sem instalar nada.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cada selo tem fonte: medição, teoria sem prova ou invenção do vídeo.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Dimensões extras observadas até hoje: zero.</span></li>
 </ul>
 </div>
-<figure class="f1"><img alt="Escada de luz que sobe de um ponto: degraus de ponto, linha, quadrado, cubo e relógio, e depois degraus que viram luz" height="733" src="assets/hero.jpg" width="1100"/></figure>
+<figure class="f1"><img alt="Formas de luz que sobem de um ponto: um ponto, uma linha, um quadrado, um cubo e um relógio, e depois formas que viram luz" height="733" src="assets/hero.jpg" width="1100"/></figure>
 </div></header>
 
 <main>
 
-
-
-
 <section id="resumo"><div class="wrap"><div class="col">
 <p class="kicker">Em uma frase</p>
-<p class="frase"><strong>Você quer olhar uma decisão importante por todos os lados antes de agir, e quer saber o que é verdade no vídeo das 10 dimensões.</strong> Este kit gratuito traz três coisas:</p>
+<p class="frase"><strong>Você viu o vídeo das 10 dimensões e quer saber o que ali é verdade.</strong> Este guia gratuito mostra o que o vídeo diz em cada dimensão, do 0 ao 10, e põe ao lado o que a ciência diz:</p>
 <ul class="tres-j">
-<li>a física: o que o vídeo diz e o que a ciência diz, ponto por ponto, com fonte;</li>
-<li>a escada: 11 perguntas, do "ponto" (o fato) ao "de volta ao ponto" (o próximo passo);</li>
-<li>três exemplos de uso, com casos fictícios: mudar de emprego, comprar um carro, retomar os estudos.</li>
+<li>uma animação por dimensão, para ver a ideia sem fórmula;</li>
+<li>o selo de cada uma: certo ou errado;</li>
+<li>embaixo, os erros explicados, com a fonte.</li>
 </ul>
-<p class="mut">A escada é metáfora de pensamento, e o kit diz isso em voz alta. Ela não prova nada sobre o universo.</p>
+<p class="mut">Não é preciso saber física nem instalar nada: é só ler.</p>
 <h2 style="margin-top:44px">O que é uma dimensão</h2>
-<p class="sub">Na física e na matemática, dimensão é quantos números você precisa para dizer onde uma coisa está. Num fio, basta um (a distância desde a ponta). Num mapa, dois. Numa sala, três: frente, lado e altura. Somando o tempo, a física de Einstein trata espaço e tempo juntos, com quatro números: o espaço-tempo.</p>
-
-<p class="analogia"><b>Como no dia a dia:</b> marcar um encontro. "Na rua tal" é uma dimensão; "na esquina da rua tal com a rua tal" são duas; "no 5º andar do prédio da esquina", três; "às 15h", quatro. Sem a hora, o encontro não acontece.</p>
+<p class="sub">Dimensão é quantos números você precisa para dizer onde uma coisa está. Num fio, basta um: a distância desde a ponta. Num mapa, dois. Numa sala, três: frente, lado e altura. Somando o tempo, a física de Einstein trata espaço e tempo juntos, com quatro números.</p>
+<p class="analogia"><b>Como no dia a dia:</b> marcar um encontro. "Na rua tal" é um número; "na esquina da rua tal com a rua tal", dois; "no 5º andar do prédio da esquina", três; "às 15h", quatro. Guarde essa ideia: ela mostra onde o vídeo sai da ciência.</p>
 </div></div></section>
 
 <section id="quem"><div class="wrap">
 <p class="kicker">Para quem</p>
 <h2>É para você se…</h2>
 <div class="publicos">
-<article class="pub"><img alt="Mesa com uma carta, uma chave de carro e um caderno com uma escada desenhada à mão" class="quem-img" height="507" loading="lazy" src="assets/quem-decisao.jpg" width="760"/>
-<h3>Você tem uma decisão parada</h3>
-<p>Uma proposta de emprego, uma compra grande, voltar a estudar. Você pensa, pensa, e fica girando nas mesmas duas ou três ideias.</p>
-<p class="usa">Usa: a escada das 11 perguntas</p></article>
 <article class="pub"><img alt="Celular sobre a mesa mostrando uma esfera de luz atravessando um plano de vidro, ao lado de um livro antigo de geometria" class="quem-img" height="507" loading="lazy" src="assets/quem-curioso.jpg" width="760"/>
 <h3>Você viu o vídeo e ficou na dúvida</h3>
-<p>Universos paralelos na 5ª dimensão, tudo colapsando na 10ª. Você quer saber o que disso é ciência medida e o que é história bem contada.</p>
-<p class="usa">Usa: o que o vídeo diz × o que a ciência diz</p></article>
+<p>Universos paralelos na 5ª dimensão, tudo virando um ponto na 10ª. Parece ciência, tem tom de ciência. Você quer saber o que disso foi medido e o que é história.</p>
+<p class="usa">Usa: as 11 faixas, com o selo de cada uma</p></article>
 <article class="pub"><img alt="Lousa de sala de aula com ponto, linha, quadrado e cubo desenhados a giz e um relógio na parede" class="quem-img" height="507" loading="lazy" src="assets/quem-professor.jpg" width="760"/>
-<h3>Você ensina ou conversa com jovens</h3>
-<p>Professor, pai, mãe. O vídeo chegou no celular de alguém e você quer uma tabela simples para separar o fato da fantasia, sem matar a curiosidade.</p>
-<p class="usa">Usa: a tabela da física e as fontes</p></article>
+<h3>Alguém te mandou o vídeo e perguntou se é verdade</h3>
+<p>Um filho, um aluno, um amigo. Você quer responder com calma, mostrando o que o vídeo acerta e o que ele inventa, sem matar a curiosidade.</p>
+<p class="usa">Usa: a tabela e os erros explicados</p></article>
 </div>
 </div></section>
 
 <section id="passos"><div class="wrap">
-<figure class="largo topo-sec"><img alt="Banner com seis cartões: 0 a 4 física medida, 5 a 10 narrativa, cordas 10 ou 11 sem confirmação, a escada das 11 perguntas, 3 exemplos, kit grátis" height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
+<figure class="largo topo-sec"><img alt="Banner com seis cartões: 0 a 3 geometria certo, 4 tempo medido no GPS certo, 5 universos paralelos errado, 6 a 9 multiverso sem prova errado, 10 tudo vira um ponto errado, cordas 10 dimensões sem prova" height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
 <hr class="risco"/>
 <p class="kicker">Como funciona</p>
-<h2>Como a escada analisa uma decisão, em 4 passos</h2>
-<p class="sub">Você escreve; o programa pergunta, organiza e guarda. Leva de 15 a 30 minutos, no seu ritmo.</p>
+<h2>Como ler esta página, em 3 passos</h2>
+<p class="sub">Leva uns 10 minutos. Você pode ir direto à dimensão que mais te intrigou.</p>
 <div class="passos">
 <article class="passo">
-<header><span class="n">1</span><h3>Você diz qual é a decisão</h3></header>
-<div class="quem"><span class="tag">Você</span><p>Em poucas palavras: "mudar de emprego", "comprar um carro". Pela sua IA, é só dizer isso a ela.</p></div>
-<p class="porque"><span>Por quê</span> Dá nome à análise. O programa usa esse nome no título e no arquivo que grava no fim.</p>
+<header><span class="n">1</span><h3>Você vê a dimensão se formar</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Cada faixa tem uma animação: o ponto vira linha, a linha vira plano, o cubo ganha profundidade, os relógios andam. Do 5 em diante, a animação mostra o que o vídeo conta.</p></div>
+<p class="porque"><span>Por quê</span> Ver a ideia ajuda mais que ler a fórmula, e deixa claro o que muda de uma dimensão para a outra.</p>
 </article>
 <article class="passo">
-<header><span class="n">2</span><h3>O programa faz as 11 perguntas, uma por vez</h3></header>
-<div class="quem"><span class="tag prog">O programa</span><p>Começa no degrau 0, "Ponto", e sobe até o 10, "De volta ao ponto". Cada pergunta vem com uma dica curta, como "dinheiro × tempo" no degrau 2.</p></div>
-<p class="porque"><span>Por quê</span> Uma pergunta por vez impede você de pular direto para a conclusão. O valor da escada está no caminho.</p>
+<header><span class="n">2</span><h3>O selo diz se é certo ou errado</h3></header>
+<div class="quem"><span class="tag prog">O guia</span><p>Ao lado de cada dimensão: o que o vídeo diz, com palavras nossas, o que a ciência diz e o selo ✅ certo ou ❌ errado.</p></div>
+<p class="porque"><span>Por quê</span> O vídeo conta tudo no mesmo tom. O selo separa o que foi medido do que foi inventado.</p>
 </article>
 <article class="passo">
-<header><span class="n">3</span><h3>Você responde por escrito</h3></header>
-<div class="quem"><span class="tag">Você</span><p>Uma ou duas frases por pergunta. Se não souber, deixe em branco: o resultado mostra "(em branco)" naquele degrau.</p></div>
-<p class="porque"><span>Por quê</span> Escrito, você vê o que ainda não sabe. O que fica em branco é o que falta descobrir.</p>
-</article>
-<article class="passo">
-<header><span class="n">4</span><h3>O programa grava a análise</h3></header>
-<div class="quem"><span class="tag prog">O programa</span><p>Grava um arquivo com as 11 respostas e um resumo: o fato e o próximo passo. Se a pergunta 10 ficou vazia, ele avisa que a análise não terminou.</p></div>
-<p class="porque"><span>Por quê</span> Sem próximo passo, pensar não vira ação. O arquivo fica com você para reler ou mostrar a alguém.</p>
+<header><span class="n">3</span><h3>Embaixo, o porquê de cada erro</h3></header>
+<div class="quem"><span class="tag prog">O guia</span><p>Na parte "O que está errado", cada erro aparece explicado em linguagem simples, com a fonte e uma comparação do dia a dia.</p></div>
+<p class="porque"><span>Por quê</span> Saber que está errado é pouco. Entender por que deixa você pronto para o próximo vídeo do mesmo tipo.</p>
 </article>
 </div>
 </div></section>
 
 <section id="jeitos"><div class="wrap">
-<p class="kicker">As 3 partes</p>
-<h2>Física medida, narrativa do vídeo e a escada: o que cada parte é</h2>
-<p class="sub">Cada animação abaixo mostra os dados de uma parte. As duas primeiras explicam o vídeo; a terceira é a ferramenta que você usa.</p>
+<p class="kicker">As 11 dimensões</p>
+<h2>As 11 dimensões do vídeo, uma por uma</h2>
+<p class="sub">O vídeo promete 10 e vai do 0 ao 10: são 11. Em cada faixa, o que ele diz, o que a ciência diz e o selo. Do 0 ao 4: certo. Do 5 ao 10: errado.</p>
 <div class="jeitos-l">
+
 <article class="jeito-l">
-<div class="scan" data-cena="5"><div class="ctl"><span>De 0 a 4: o que já foi medido</span><button data-btn="" type="button">Pausar</button></div>
-<div class="dims">
-<div class="dm" data-at="1"><i class="d0"></i><b>0</b><small>ponto</small></div>
-<div class="dm" data-at="2"><i class="d1"></i><b>1</b><small>linha</small></div>
-<div class="dm" data-at="3"><i class="d2"></i><b>2</b><small>plano</small></div>
-<div class="dm" data-at="4"><i class="d3"></i><b>3</b><small>volume</small></div>
-<div class="dm" data-at="5"><i class="d4">⏱</i><b>4</b><small>tempo</small></div>
-</div>
-<p class="gps" data-at="5">Relógio do GPS em órbita: <b>+38 µs por dia</b>, corrigido todo dia. Medido.</p>
+<div class="scan" data-cena="3"><div class="ctl"><span>Dimensão 0: o ponto</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c0"><i class="pt" data-at="1"></i><span class="rot r-c" data-at="2">sem comprimento, sem largura, sem altura</span></div>
+<p class="selo ok" data-at="3">✅ Certo</p>
 </div>
 <div class="jl-txt">
-<p class="num">Parte 1</p>
-<h3>De 0 a 4: física medida</h3>
-<p class="bom">Ponto, linha, plano, volume e tempo: aqui o vídeo acerta.</p>
-<p>Até o volume é geometria de escola. O tempo como quarta dimensão vem da relatividade de Einstein, e ela foi medida: o relógio dos satélites de GPS anda cerca de 38 microssegundos (milionésimos de segundo) por dia mais rápido que o do chão, e o sistema corrige isso; sem a correção, a posição erraria cada vez mais. O "rio de mão única" do vídeo é só imagem.</p>
-<p class="analogia">Como no dia a dia: o GPS do seu celular funciona porque alguém levou o tempo a sério como dimensão.</p>
-<ul class="chips"><li>geometria</li><li>relatividade</li><li>medido no GPS</li></ul>
+<p class="num">Dimensão 0</p>
+<h3>O ponto</h3>
+<p class="bom"><span class="sel ok">✅ Certo</span> Um ponto não tem tamanho: zero dimensões.</p>
+<p><b>O vídeo diz:</b> tudo começa num ponto sem tamanho, como o pino da sua localização no mapa do celular.</p>
+<p><b>A ciência diz:</b> correto. Na geometria, o ponto marca só uma posição. Mas ele é o ponto de partida, não uma das dimensões do universo: ao pô-lo na lista, o vídeo promete 10 e mostra 11 (erro 1, lá embaixo).</p>
 </div>
 </article>
+
 <article class="jeito-l">
-<div class="scan" data-cena="4"><div class="ctl"><span>De 5 a 10: o vídeo × a física</span><button data-btn="" type="button">Pausar</button></div>
-<div class="vs">
-<p class="vs-h"><span>O vídeo diz</span><span>A física diz</span></p>
-<div class="vs-l" data-at="1"><p>5ª = universos paralelos</p><p>5ª dimensão de Kaluza-Klein: espacial e enrolada <em>sem confirmação</em></p></div>
-<div class="vs-l" data-at="2"><p>6ª a 9ª = dobrar mundos, multiverso</p><p>nenhuma fonte confiável <em class="x">sem base</em></p></div>
-<div class="vs-l" data-at="3"><p>10ª = tudo colapsa num ponto</p><p>cordas: 10 dimensões; M-teoria: 11 <em>sem confirmação</em></p></div>
-<div class="vs-l" data-at="4"><p>"são modelos teóricos"</p><p>certo: nenhuma dimensão extra foi vista <em class="ok">correto</em></p></div>
-</div>
+<div class="scan" data-cena="3"><div class="ctl"><span>Dimensão 1: a linha</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c1"><i class="pt on"></i><i class="ln" data-at="1"></i><span class="rot r-c" data-at="2">← só para a frente ou para trás →</span></div>
+<p class="selo ok" data-at="3">✅ Certo</p>
 </div>
 <div class="jl-txt">
-<p class="num">Parte 2</p>
-<h3>De 5 a 10: narrativa do vídeo</h3>
-<p class="bom">A física fala em mais dimensões, mas não nessas.</p>
-<p>Na teoria das cordas (a ideia de que as partículas seriam cordas minúsculas vibrando), o universo teria 10 dimensões; numa versão maior, a M-teoria, 11. As que não vemos estariam enroladas, pequenas demais para perceber. É matemática consistente, sem nenhuma confirmação em experimento. Já "universos paralelos na 5ª" e "colapso na 10ª" não aparecem em nenhuma fonte confiável: são a história do vídeo.</p>
-<p class="analogia">Como no dia a dia: um filme "baseado em fatos reais". O começo aconteceu; o resto foi roteiro.</p>
-<ul class="chips"><li>teoria das cordas</li><li>sem confirmação</li><li>metáfora do vídeo</li></ul>
+<p class="num">Dimensão 1</p>
+<h3>A linha</h3>
+<p class="bom"><span class="sel ok">✅ Certo</span> Um número basta para dizer onde você está.</p>
+<p><b>O vídeo diz:</b> puxe o ponto e ele vira uma linha; nela, só dá para ir para a frente ou para trás.</p>
+<p><b>A ciência diz:</b> correto. Numa linha, a posição é um número só: a distância desde o começo.</p>
+<p class="analogia">Como no dia a dia: o quilômetro da estrada. "Estou no km 32" diz tudo.</p>
 </div>
 </article>
+
 <article class="jeito-l">
-<div class="scan" data-cena="11" data-ms="420"><div class="ctl"><span>A escada, degrau por degrau</span><button data-btn="" type="button">Pausar</button></div>
-<ol class="escada">
-<li data-at="1"><b>0</b> Ponto: o fato</li>
-<li data-at="2"><b>1</b> Linha: a sequência</li>
-<li data-at="3"><b>2</b> Plano: o que puxa para lados opostos</li>
-<li data-at="4"><b>3</b> Volume: o contexto</li>
-<li data-at="5"><b>4</b> Tempo: o que não volta</li>
-<li data-at="6"><b>5</b> Escolhas: 2 ou 3 caminhos</li>
-<li data-at="7"><b>6</b> Versões: lado a lado</li>
-<li data-at="8"><b>7</b> Regras: o que você trata como lei</li>
-<li data-at="9"><b>8</b> Conexões: efeitos em cadeia</li>
-<li data-at="10"><b>9</b> Criador: e se desenhasse do zero?</li>
-<li data-at="11" class="fim"><b>10</b> De volta ao ponto: o passo de 24 h</li>
-</ol>
+<div class="scan" data-cena="3"><div class="ctl"><span>Dimensão 2: o plano</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c2"><i class="sq" data-at="1"></i><span class="rot r-b" data-at="2">comprimento e largura, sem espessura</span></div>
+<p class="selo ok" data-at="3">✅ Certo</p>
 </div>
 <div class="jl-txt">
-<p class="num">Parte 3</p>
-<h3>A escada das 11 perguntas</h3>
-<p class="bom">A ferramenta: cada "dimensão" vira uma pergunta sobre a sua decisão.</p>
-<p>A imagem do vídeo, subir de um ponto até tudo voltar a um ponto, vira um roteiro de pensamento. Os degraus 0 a 4 olham o fato, a sequência, o conflito, o contexto e o tempo. Os degraus 5 a 9 abrem os caminhos, comparam, questionam as regras que você aceitou e perguntam o que você quer. O 10 fecha tudo num passo pequeno para as próximas 24 horas.</p>
-<p class="analogia">Como no dia a dia: o checklist do piloto. Ele não voa o avião, mas impede que você esqueça um item importante.</p>
-<ul class="chips"><li>11 perguntas</li><li>uma por vez</li><li>termina numa ação</li></ul>
+<p class="num">Dimensão 2</p>
+<h3>O plano</h3>
+<p class="bom"><span class="sel ok">✅ Certo</span> Dois números marcam qualquer lugar.</p>
+<p><b>O vídeo diz:</b> alargue a linha e ela vira uma superfície, com comprimento e largura, mas sem espessura.</p>
+<p><b>A ciência diz:</b> correto. Num plano, dois números dizem onde você está, como latitude e longitude.</p>
+<p class="analogia">Como no dia a dia: um mapa de papel. Ele mostra ruas, mas não a altura dos prédios.</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Dimensão 3: o volume</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c3"><i class="f" data-at="1"></i><i class="b" data-at="2"></i><span class="ar" data-at="3"><i class="e1"></i><i class="e2"></i><i class="e3"></i><i class="e4"></i></span></div>
+<p class="selo ok" data-at="4">✅ Certo</p>
+</div>
+<div class="jl-txt">
+<p class="num">Dimensão 3</p>
+<h3>O volume</h3>
+<p class="bom"><span class="sel ok">✅ Certo</span> Frente, lado e altura: o mundo em que você vive.</p>
+<p><b>O vídeo diz:</b> some a profundidade e surge o mundo de três dimensões, onde dá para medir distância, tamanho e forma.</p>
+<p><b>A ciência diz:</b> correto. Três números dizem onde fica qualquer coisa numa sala.</p>
+<p class="analogia">Como no dia a dia: "5º andar do prédio da esquina". Sem o andar, o entregador não te acha.</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Dimensão 4: o tempo</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c4"><div class="rl r1"><i></i><small>no chão</small></div><div class="rl r2"><i></i><small>no satélite de GPS</small></div><span class="rot r-b" data-at="2">o relógio do satélite adianta 38 µs por dia</span><span class="rot r-b2" data-at="3">medido, e corrigido todo dia</span><i data-at="1"></i></div>
+<p class="selo ok" data-at="4">✅ Certo</p>
+</div>
+<div class="jl-txt">
+<p class="num">Dimensão 4</p>
+<h3>O tempo</h3>
+<p class="bom"><span class="sel ok">✅ Certo</span> O tempo anda em ritmos diferentes, e isso foi medido.</p>
+<p><b>O vídeo diz:</b> a 4ª dimensão é o tempo, e ele passa mais devagar para quem se move rápido ou está numa gravidade forte.</p>
+<p><b>A ciência diz:</b> correto. Na relatividade de Einstein, espaço e tempo formam um conjunto só. O relógio de um satélite de GPS adianta cerca de 38 microssegundos (milionésimos de segundo) por dia em relação ao do chão, e o sistema corrige isso. Só o exemplo do vídeo exagera: "um minuto aqui, anos em casa" (erro 3).</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Dimensão 5: o que o vídeo conta</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c5"><svg viewBox="0 0 300 150" aria-hidden="true"><path data-at="1" d="M150 145 V100"/><path data-at="2" d="M150 100 L100 65 M150 100 L200 65"/><path data-at="3" d="M100 65 L75 35 M100 65 L125 35 M200 65 L175 35 M200 65 L225 35"/><text data-at="3" x="62" y="24">outra casa</text><text data-at="3" x="188" y="24">outro emprego</text></svg></div>
+<p class="selo x" data-at="4">❌ Errado</p>
+</div>
+<div class="jl-txt">
+<p class="num">Dimensão 5</p>
+<h3>Universos paralelos</h3>
+<p class="bom"><span class="sel x">❌ Errado</span> Escolha não é dimensão.</p>
+<p><b>O vídeo diz:</b> na 5ª, cada escolha sua abre um universo novo, como os galhos de uma árvore, com outra casa e outro emprego.</p>
+<p><b>A ciência diz:</b> a 5ª dimensão que a física estudou (Kaluza, em 1921) é mais uma direção de espaço, enrolada e minúscula, e nunca foi confirmada. Não tem relação com universos paralelos (erro 2).</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Dimensão 6: o que o vídeo conta</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c6"><div class="junta" data-at="3"><span class="v v1" data-at="1">versão A</span><span class="v v2" data-at="2">versão B</span><span class="v v3" data-at="2">versão C</span></div></div>
+<p class="selo x" data-at="4">❌ Errado</p>
+</div>
+<div class="jl-txt">
+<p class="num">Dimensão 6</p>
+<h3>Todas as versões da sua vida</h3>
+<p class="bom"><span class="sel x">❌ Errado</span> Não achamos fonte científica para isso.</p>
+<p><b>O vídeo diz:</b> na 6ª, você vê todas as versões possíveis da sua vida ao mesmo tempo e pode dobrar dois mundos para pular para outro final.</p>
+<p><b>A ciência diz:</b> nada. Não achamos nenhuma fonte científica que descreva algo assim. É roteiro de ficção.</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="6"><div class="ctl"><span>Dimensão 7: o que o vídeo conta</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c7"><div class="est"><i class="lv l1" data-at="1"></i><i class="lv l2" data-at="2"></i><i class="lv l3" data-at="3"></i><i class="lv l4" data-at="4"></i><i class="lv l5" data-at="4"></i></div><span class="rot r-b" data-at="5">cada livro, um universo com outras leis</span></div>
+<p class="selo x" data-at="6">❌ Errado</p>
+</div>
+<div class="jl-txt">
+<p class="num">Dimensão 7</p>
+<h3>O multiverso</h3>
+<p class="bom"><span class="sel x">❌ Errado</span> Multiverso é hipótese, e não é a "7ª dimensão".</p>
+<p><b>O vídeo diz:</b> a 7ª é uma biblioteca de universos, cada um com começo e leis da física diferentes; nela, até mágica poderia existir.</p>
+<p><b>A ciência diz:</b> a ideia de muitos universos com leis diferentes existe em algumas teorias, mas é especulação, sem teste até hoje. E ninguém a chama de 7ª dimensão (erro 4).</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Dimensão 8: o que o vídeo conta</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c8"><svg viewBox="0 0 300 150" aria-hidden="true"><g data-at="1"><circle cx="50" cy="40" r="7"/><circle cx="150" cy="25" r="7"/><circle cx="250" cy="45" r="7"/><circle cx="90" cy="115" r="7"/><circle cx="210" cy="115" r="7"/></g><path data-at="2" d="M50 40 L150 25 L250 45 M50 40 L90 115 L210 115 L250 45"/><path data-at="3" d="M150 25 L90 115 M150 25 L210 115 M50 40 L210 115"/></svg></div>
+<p class="selo x" data-at="4">❌ Errado</p>
+</div>
+<div class="jl-txt">
+<p class="num">Dimensão 8</p>
+<h3>A teia de universos</h3>
+<p class="bom"><span class="sel x">❌ Errado</span> Não achamos fonte científica para isso.</p>
+<p><b>O vídeo diz:</b> na 8ª, os universos se ligam numa teia gigante, e o Big Bang de um pode fazer nascer outro.</p>
+<p><b>A ciência diz:</b> nenhuma fonte científica numera nada assim. É imagem do vídeo.</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Dimensão 9: o que o vídeo conta</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c9"><div class="folha"><i class="baixo"></i><i class="cima" data-at="2"></i></div><span class="rot r-b" data-at="3">cada dobra, um universo novo?</span><i data-at="1"></i></div>
+<p class="selo x" data-at="4">❌ Errado</p>
+</div>
+<div class="jl-txt">
+<p class="num">Dimensão 9</p>
+<h3>A folha que se dobra</h3>
+<p class="bom"><span class="sel x">❌ Errado</span> Sem base científica.</p>
+<p><b>O vídeo diz:</b> na 9ª, o multiverso inteiro é uma folha de papel; cada dobra cria um universo, e você vira o criador.</p>
+<p><b>A ciência diz:</b> não há fonte científica para isso. E "criador" já é assunto de fé ou de ficção, não de física.</p>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Dimensão 10: o que o vídeo conta</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn c10"><div class="col-p" data-at="2"><i style="--x:-110px;--y:-40px"></i><i style="--x:-60px;--y:35px"></i><i style="--x:0px;--y:-50px"></i><i style="--x:70px;--y:30px"></i><i style="--x:115px;--y:-35px"></i><i style="--x:-120px;--y:30px"></i><i style="--x:40px;--y:-15px"></i><i style="--x:-25px;--y:10px"></i></div><span class="rot r-b" data-at="3">na física: 10 dimensões, 6 enroladas, nada colapsa</span><i data-at="1"></i></div>
+<p class="selo x" data-at="4">❌ Errado</p>
+</div>
+<div class="jl-txt">
+<p class="num">Dimensão 10</p>
+<h3>Tudo volta a um ponto</h3>
+<p class="bom"><span class="sel x">❌ Errado</span> O número 10 existe na física, com outro sentido.</p>
+<p><b>O vídeo diz:</b> na 10ª, tudo colapsa num único ponto, o fim e o começo, e o universo volta ao zero.</p>
+<p><b>A ciência diz:</b> a teoria das cordas (a ideia de que as partículas seriam cordas minúsculas vibrando) precisa de 10 dimensões: 9 de espaço e 1 de tempo, com 6 enroladas, pequenas demais para ver. Nada colapsa num ponto. E nenhuma dimensão extra foi observada até hoje.</p>
 </div>
 </article>
 </div>
+
 <div class="tabela-wrap">
 <table class="tabela">
-<thead><tr><th></th><th>De 0 a 4</th><th>De 5 a 10</th><th>A escada</th></tr></thead>
+<thead><tr><th>Nº</th><th>O vídeo diz</th><th>Selo</th><th>A ciência diz</th></tr></thead>
 <tbody>
-<tr><th>O que é</th><td>ponto, linha, plano, volume e tempo</td><td>paralelos, multiverso, colapso (no vídeo)</td><td>11 perguntas para uma decisão</td></tr>
-<tr><th>Status</th><td>física estabelecida e medida</td><td>narrativa; na física, cordas 10D e 11D sem confirmação</td><td>metáfora de pensamento, dita como metáfora</td></tr>
-<tr><th>Prova</th><td>GPS, relógios atômicos</td><td>nenhuma dimensão extra observada</td><td>9 testes do programa</td></tr>
-<tr><th>Para que serve aqui</th><td>entender o vídeo</td><td>não confundir história com ciência</td><td>pensar e decidir</td></tr>
+<tr><th>0</th><td>um ponto sem tamanho</td><td>✅ certo</td><td>geometria; ponto de partida, não dimensão a mais</td></tr>
+<tr><th>1</th><td>a linha: frente e trás</td><td>✅ certo</td><td>geometria</td></tr>
+<tr><th>2</th><td>o plano, sem espessura</td><td>✅ certo</td><td>geometria</td></tr>
+<tr><th>3</th><td>o volume: o nosso mundo</td><td>✅ certo</td><td>geometria</td></tr>
+<tr><th>4</th><td>o tempo, que passa em ritmos diferentes</td><td>✅ certo</td><td>relatividade, medida no GPS (o "anos em casa" é exagero)</td></tr>
+<tr><th>5</th><td>universos paralelos das suas escolhas</td><td>❌ errado</td><td>a 5ª da física (Kaluza) é espaço enrolado, sem prova</td></tr>
+<tr><th>6</th><td>ver todas as versões e pular entre elas</td><td>❌ errado</td><td>sem fonte científica</td></tr>
+<tr><th>7</th><td>biblioteca de universos com outras leis</td><td>❌ errado</td><td>multiverso é hipótese, não "7ª dimensão"</td></tr>
+<tr><th>8</th><td>teia de universos ligados</td><td>❌ errado</td><td>sem fonte científica</td></tr>
+<tr><th>9</th><td>folha que se dobra; você é o criador</td><td>❌ errado</td><td>sem fonte científica</td></tr>
+<tr><th>10</th><td>tudo colapsa num ponto</td><td>❌ errado</td><td>cordas: 10 dimensões (9 de espaço e 1 de tempo), sem prova; nada colapsa</td></tr>
 </tbody>
 </table>
 </div>
 </div></section>
 
 <section id="importantes"><div class="wrap">
-<p class="kicker">Questões importantes</p>
-<h2>Duas perguntas antes de usar</h2>
+<p class="kicker">O que está errado</p>
+<h2>O que o vídeo erra, e por quê</h2>
+<p class="sub">São quatro erros. O primeiro aparece logo no título.</p>
+
 <div class="questao">
-<h3 class="q-tit"><span>1</span> Então o vídeo das 10 dimensões é mentira?</h3>
-<p class="sub">Não inteiro. A primeira metade é física; a segunda é uma história. O problema é que ele conta as duas no mesmo tom.</p>
+<h3 class="q-tit"><span>1</span> Diz 10 dimensões e conta 11</h3>
+<p class="sub">O vídeo promete as 10 dimensões do universo e mostra 11 degraus, do 0 ao 10.</p>
 <div class="duas">
 <div class="bloco">
-<h3>O que tem base</h3>
-<ul class="lista sim">
-<li><div><strong>De 0 a 4 dimensões</strong><span>geometria e relatividade, com o tempo mais lento medido em satélites e em relógios atômicos.</span></div></li>
-<li><div><strong>Existem teorias com 10 e 11 dimensões</strong><span>a das cordas e a M-teoria. São hipóteses: nenhum experimento as confirmou até hoje.</span></div></li>
-<li><div><strong>O aviso de que são "modelos teóricos"</strong><span>o vídeo diz isso, e está certo.</span></div></li>
+<h3>O vídeo faz assim</h3>
+<ul class="lista">
+<li><div><strong>Começa no 0 e sobe até o 10</strong><span>como se cada dimensão fosse um degrau acima da anterior.</span></div></li>
+<li><div><strong>Chama o ponto de "dimensão zero"</strong><span>e o conta junto com as outras.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
-<h3>O que não tem base</h3>
-<ul class="lista">
-<li><div><strong>5ª dimensão = universos paralelos</strong><span>a 5ª dimensão da física (Kaluza-Klein, 1921) é espacial e serve para unir forças, sem relação com "paralelos".</span></div></li>
-<li><div><strong>6ª a 9ª como níveis de multiverso</strong><span>não achamos nenhuma fonte confiável que numere assim.</span></div></li>
-<li><div><strong>10ª = tudo colapsa num ponto</strong><span>na teoria das cordas não existe esse "colapso".</span></div></li>
+<h3>Por que está errado</h3>
+<ul class="lista sim">
+<li><div><strong>O 0 não é uma dimensão do universo</strong><span>"zero dimensões" quer dizer nenhuma: o ponto entrou na lista como se fosse uma delas.</span></div></li>
+<li><div><strong>As 10 da física não são degraus</strong><span>na teoria das cordas, são 9 de espaço e 1 de tempo, todas existindo juntas, como as 3 de uma sala. O nosso mundo já usa 4 delas; no vídeo, depois do tempo vêm 6 degraus que a física não tem.</span></div></li>
 </ul>
 </div>
 </div>
-<p class="analogia"><b>Como no dia a dia:</b> um professor que começa com a matéria da prova e termina contando uma lenda, sem mudar a voz. Este kit muda a voz: diz em cada ponto se é medido, teoria ou metáfora.</p>
+<p class="analogia"><b>Como no dia a dia:</b> uma lista das "10 maiores cidades" numerada de 0 a 10. Ou sobrou uma, ou a de número 0 nem devia estar ali.</p>
 </div>
+
 <div class="questao">
-<h3 class="q-tit"><span>2</span> Uma metáfora de física serve para decidir a vida?</h3>
-<p class="sub">Serve como roteiro de perguntas, não como prova. O que ajuda é a ordem: do fato ao próximo passo, sem pular o meio.</p>
+<h3 class="q-tit"><span>2</span> Escolha, universo e criador não são dimensões</h3>
+<p class="sub">Do 5 em diante, o vídeo troca o sentido da palavra "dimensão" sem avisar.</p>
 <div class="duas">
 <div class="bloco">
-<h3>O que a escada faz</h3>
-<ul class="lista sim">
-<li><div><strong>Obriga a olhar o que você pulava</strong><span>o contexto, o tempo, os outros caminhos e as regras que você trata como lei.</span></div></li>
-<li><div><strong>Separa o que volta do que não volta</strong><span>no degrau 4: como isso muda em 1 semana, 1 ano e 5 anos?</span></div></li>
-<li><div><strong>Termina numa ação</strong><span>no exemplo fictício de emprego: "pedir o contrato por escrito e marcar 20 minutos com o chefe, hoje até as 18h".</span></div></li>
+<h3>O vídeo faz assim</h3>
+<ul class="lista">
+<li><div><strong>5ª = as suas escolhas</strong><span>cada decisão abre um universo.</span></div></li>
+<li><div><strong>6ª a 9ª = versões, bibliotecas, teias, dobras</strong><span>cada uma, um nível acima da outra.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
-<h3>O que ela não faz</h3>
-<ul class="lista">
-<li><div><strong>Prever o futuro</strong><span>ela organiza o que você já sabe; não adivinha.</span></div></li>
-<li><div><strong>Dizer qual caminho é o certo</strong><span>a decisão continua sendo sua.</span></div></li>
-<li><div><strong>Substituir um profissional</strong><span>em saúde, dinheiro grande ou segurança, use a escada para organizar e depois consulte quem entende.</span></div></li>
+<h3>Por que está errado</h3>
+<ul class="lista sim">
+<li><div><strong>Dimensão é uma direção para medir</strong><span>"quantos números para dizer onde", como na explicação lá de cima. Escolha não é direção.</span></div></li>
+<li><div><strong>A 5ª dimensão da física é outra coisa</strong><span>Kaluza (1921) e Klein (1926) propuseram uma direção de espaço a mais, enrolada num círculo minúsculo, para unir gravidade e eletromagnetismo. Nunca foi confirmada.</span></div></li>
 </ul>
 </div>
 </div>
-<p class="analogia"><b>Como no dia a dia:</b> a lista de compras não escolhe o jantar, mas faz você sair do mercado sem esquecer nada.</p>
+<p class="analogia"><b>Como no dia a dia:</b> é como chamar o seu humor de "o quinto andar do prédio". Dá uma imagem bonita, mas não é andar.</p>
+</div>
+
+<div class="questao">
+<h3 class="q-tit"><span>3</span> O tempo não fica tão devagar assim</h3>
+<p class="sub">A ideia está certa; o tamanho do efeito, não.</p>
+<div class="duas">
+<div class="bloco">
+<h3>O vídeo faz assim</h3>
+<ul class="lista">
+<li><div><strong>Um minuto aqui, anos em casa</strong><span>o personagem volta e o cacto cresceu anos.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Por que está errado</h3>
+<ul class="lista sim">
+<li><div><strong>Na Terra, o efeito é de milionésimos de segundo</strong><span>38 microssegundos por dia no GPS; 59 bilionésimos de segundo em relógios que deram a volta ao mundo de avião, em 1971.</span></div></li>
+<li><div><strong>"Anos em casa" pede condições extremas</strong><span>perto de um buraco negro ou quase na velocidade da luz.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> é verdade que a água evapora sozinha. Não é verdade que o copo seca enquanto você pisca.</p>
+</div>
+
+<div class="questao">
+<h3 class="q-tit"><span>4</span> Multiverso e 10 dimensões não foram vistos</h3>
+<p class="sub">O vídeo mistura teorias sérias com invenção, no mesmo tom.</p>
+<div class="duas">
+<div class="bloco">
+<h3>O vídeo faz assim</h3>
+<ul class="lista">
+<li><div><strong>Fala do multiverso como um lugar</strong><span>uma biblioteca que dá para visitar.</span></div></li>
+<li><div><strong>Faz um aviso rápido</strong><span>"são modelos teóricos", e segue no mesmo tom de certeza.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Por que está errado</h3>
+<ul class="lista sim">
+<li><div><strong>Teoria sem prova não é fato</strong><span>a teoria das cordas e o multiverso são ideias de físicos sérios, mas nenhum experimento as confirmou.</span></div></li>
+<li><div><strong>Zero dimensões extras observadas</strong><span>nem no acelerador LHC, nem em testes da gravidade em distâncias menores que 1 milímetro.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> a previsão do tempo para daqui a um mês. Pode ser feita com método sério, mas ainda não aconteceu.</p>
 </div>
 </div></section>
 
 <section id="precisa"><div class="wrap">
 <p class="kicker">Antes de começar</p>
-<h2>O que você precisa ter, e o que o kit não promete</h2>
-<p class="sub"><strong>Só quer ler?</strong> A tabela da física e os exemplos abrem direto no navegador, sem instalar nada (veja <a href="#comecar">Na prática</a>).</p>
+<h2>O que você precisa, e o que este guia não promete</h2>
 <div class="duas">
 <div class="bloco">
 <h3>Você precisa de</h3>
 <ul class="lista sim">
-<li><div><strong>Um computador com Python 3.</strong><span>Python é a linguagem em que o programa da escada foi escrito. Quase sempre já vem no Linux e no Mac; no Windows pode ser preciso instalar, e a sua IA faz isso com o seu sim.</span></div></li>
-<li><div><strong>O Claude Code ou o Codex, para o jeito mais fácil.</strong><span>São IAs que mexem em arquivos e rodam programas no seu computador, sempre pedindo licença. Testado em Linux, com Python 3.12, em 15/12/2026.</span></div></li>
-<li><div><strong>De 15 a 30 minutos e uma decisão real.</strong><span>Sem internet na hora de usar, sem conta, sem serviço pago. O kit é grátis.</span></div></li>
+<li><div><strong>Uns 10 minutos.</strong><span>É só ler. Nada para instalar, nenhuma conta, nada pago.</span></div></li>
+<li><div><strong>Se quiser ir além, uma IA de conversa.</strong><span>Como o ChatGPT, o Claude ou o Gemini, para tirar dúvidas com o pedido de "Na prática".</span></div></li>
 </ul>
 </div>
 <div class="bloco">
-<h3>O kit não promete</h3>
+<h3>Este guia não promete</h3>
 <ul class="lista">
-<li><div><strong>Dizer o que fazer.</strong><span>A escada pergunta; quem responde e decide é você.</span></div></li>
-<li><div><strong>Ensinar física avançada.</strong><span>A tabela separa fato de história com fonte; para ir fundo, siga os links dela.</span></div></li>
-<li><div><strong>Ter lido todas as fontes.</strong><span>Algumas vêm da Wikipédia, e a pesquisa diz quais não pôde abrir (Britannica, Scientific American).</span></div></li>
+<li><div><strong>Dizer quantas dimensões existem.</strong><span>Ninguém sabe. Medidas, temos quatro.</span></div></li>
+<li><div><strong>Ensinar a matemática das cordas.</strong><span>Ele separa o que foi medido do que foi inventado, com fonte.</span></div></li>
+<li><div><strong>Ter lido todas as fontes.</strong><span>Algumas vêm da Wikipédia, e a pesquisa diz quais não pôde abrir.</span></div></li>
 </ul>
 </div>
 </div>
@@ -577,11 +756,11 @@
 
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">Na prática</p>
-<h2>Para começar, cole este pedido na sua IA</h2>
+<h2>Ficou dúvida? Cole este pedido na sua IA</h2>
 <ol class="tres">
-<li><p>Abra o Claude Code ou o Codex numa pasta sua. Não tem nenhum dos dois? Use o caminho do papel, no primeiro cartão abaixo.</p></li>
-<li><p>Cole o pedido. A IA lê o kit e explica, em linguagem simples, o que é física e o que é metáfora.</p></li>
-<li><p>Diga sim e conte a sua decisão. A IA faz as 11 perguntas, uma por vez, e no fim grava a sua análise com o próximo passo.</p></li>
+<li><p>Abra a IA de conversa que você usa: ChatGPT, Claude ou Gemini.</p></li>
+<li><p>Cole o pedido e diga qual dimensão ficou estranha para você.</p></li>
+<li><p>A IA explica em linguagem simples e diz se aquilo foi medido, é teoria sem prova ou é invenção do vídeo.</p></li>
 </ol>
 <div class="pedido">
 <div class="pedido-barra">
@@ -589,13 +768,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
 </div>
-<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/dez-dimensoes (o README, o fisica.md, o metodo.md e a pasta kit). Me explique em linguagem simples, em 5 linhas, o que no vídeo das 10 dimensões é física medida e o que é metáfora. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois, pergunte qual decisão eu quero analisar e me faça as 11 perguntas da escada, uma por vez, com a dica de cada uma, esperando a minha resposta. No fim, grave a análise com o programa do kit, usando as minhas 11 respostas, e me mostre o resumo e o próximo passo. Não decida por mim e não invente respostas.</pre>
+<pre id="pedidoTxt">Leia o arquivo https://github.com/inematds/dez-dimensoes/blob/main/fisica.md . Ele compara o que um vídeo popular diz sobre as dimensões, do 0 ao 10, com o que a ciência diz. Vou te dizer qual dimensão ficou estranha para mim. Explique em linguagem simples, em até 8 linhas, e diga se aquilo foi medido, se é teoria sem confirmação ou se é invenção do vídeo, e de onde vem a informação. Se você não souber ou não conseguir abrir o arquivo, diga isso; não invente.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Leia <a href="https://github.com/inematds/dez-dimensoes/blob/main/fisica.md" target="_blank" rel="noopener">o vídeo × a ciência</a>, <a href="https://github.com/inematds/dez-dimensoes/blob/main/metodo.md" target="_blank" rel="noopener">as 11 perguntas</a> e <a href="https://github.com/inematds/dez-dimensoes/blob/main/exemplos/mudar-de-emprego.md" target="_blank" rel="noopener">um exemplo pronto</a>. Dá para responder no papel.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é um programa pequeno em Python. O repositório (a pasta pública do projeto no GitHub) é <a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">github.com/inematds/dez-dimensoes</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos, os arquivos e os testes estão no <a href="https://github.com/inematds/dez-dimensoes/blob/main/README.md" target="_blank" rel="noopener">README</a>.</p></div>
+<div class="bloco"><h3>Quer só ler, sem IA?</h3><p class="mut">Leia <a href="https://github.com/inematds/dez-dimensoes/blob/main/fisica.md" target="_blank" rel="noopener">o vídeo × a ciência</a> e <a href="https://github.com/inematds/dez-dimensoes/blob/main/pesquisa.md" target="_blank" rel="noopener">as fontes</a>.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há nada para instalar: é texto. O repositório (a pasta pública do projeto no GitHub) é <a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">github.com/inematds/dez-dimensoes</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Como o projeto foi feito e de onde vem cada dado está no <a href="https://github.com/inematds/dez-dimensoes/blob/main/README.md" target="_blank" rel="noopener">README</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -603,41 +782,40 @@
 
 <section id="prova"><div class="wrap">
 <p class="kicker">Medido</p>
-<h2>Conferido nas fontes e nos testes</h2>
+<h2>Conferido nas fontes</h2>
 <div class="numeros">
-<div class="numero"><b>38 µs</b><span>por dia é quanto o relógio de um satélite de GPS adianta em relação ao chão, pela relatividade; o sistema corrige (Ohio State, citando Ashby, 2002).</span></div>
+<div class="numero"><b>38 µs</b><span>por dia é quanto o relógio de um satélite de GPS adianta em relação ao chão; o sistema corrige (Ohio State, citando Ashby, 2002).</span></div>
 <div class="numero"><b>−59 ns</b><span>foi o atraso medido em 1971 em relógios atômicos que deram a volta ao mundo de avião para o leste (Hafele-Keating; previsto: −40 ± 23 ns).</span></div>
-<div class="numero"><b>0</b><span>dimensões extras observadas até hoje: nem no acelerador LHC nem em testes da gravidade em distâncias menores que 1 milímetro (CERN Courier, 2017).</span></div>
-<div class="numero"><b>9 de 9</b><span>testes do programa passando em 15/12/2026: as 11 perguntas, o aviso de "não é física", resposta em branco, falta do próximo passo e gravação do arquivo.</span></div>
+<div class="numero"><b>0</b><span>dimensões extras observadas até hoje: nem no acelerador LHC nem em testes da gravidade abaixo de 1 milímetro (CERN Courier, 2017).</span></div>
+<div class="numero"><b>5 de 11</b><span>itens do vídeo têm base na ciência: do 0 ao 4. Os outros 6 não.</span></div>
 </div>
 <p class="sub" style="font-size:.93rem">Fontes, com links e o que foi lido de verdade: <a href="https://github.com/inematds/dez-dimensoes/blob/main/pesquisa.md" target="_blank" rel="noopener">pesquisa.md</a> (acesso em 15/12/2026).</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
 <p class="kicker">Perguntas</p>
-<h2>Perguntas antes de começar</h2>
+<h2>Perguntas comuns</h2>
 <div class="faq">
-<details><summary>Preciso programar?</summary><p>Não. A sua IA roda o programa por você. Se preferir sem computador, as 11 perguntas funcionam no papel: estão no link "as 11 perguntas", em Na prática.</p></details>
-<details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto. O programa não usa internet nem serviço pago. Se você usar a IA para rodar, ela trabalha pela sua assinatura do Claude ou do Codex.</p></details>
-<details><summary>Então existem 10 dimensões ou não?</summary><p>Ninguém sabe. Medidas, temos quatro (três de espaço e o tempo). A teoria das cordas precisa de 10, e a M-teoria de 11, mas nenhum experimento confirmou dimensões extras até hoje.</p></details>
-<details><summary>Os exemplos são de pessoas reais?</summary><p>Não. Os três exemplos (emprego, carro, estudos) são casos fictícios, escritos para mostrar o uso, e foram gravados pelo próprio programa.</p></details>
-<details><summary>Minhas respostas vão para algum lugar?</summary><p>O programa grava a análise só no seu computador, numa pasta chamada saida. Se você usar uma IA, o que você digitar passa por ela, como em qualquer conversa.</p></details>
-<details><summary>Posso usar com a minha turma?</summary><p>Pode. A tabela do vídeo × a ciência é boa para conversar sobre como checar o que se vê na internet, e a escada funciona como exercício escrito.</p></details>
+<details><summary>Então existem 10 dimensões ou não?</summary><p>Ninguém sabe. Medidas, temos quatro: três de espaço e o tempo. A teoria das cordas precisa de 10, e uma versão maior dela, a M-teoria, de 11, mas nenhum experimento confirmou dimensões extras até hoje.</p></details>
+<details><summary>O vídeo acerta alguma coisa depois da 4ª?</summary><p>Duas coisas. O aviso de que as dimensões acima da 4ª são "modelos teóricos" está certo. E a imagem da esfera que atravessa um mundo plano e aparece para os moradores como um círculo que cresce e encolhe vem do livro Planolândia (Flatland, 1884) e é uma boa comparação.</p></details>
+<details><summary>Por que o vídeo não aparece aqui?</summary><p>Ele é de outra pessoa. Aqui contamos o que ele diz com palavras nossas, sem copiar imagem, áudio nem texto dele.</p></details>
+<details><summary>Posso usar com a minha turma?</summary><p>Pode. A tabela das 11 é boa para conversar sobre como checar o que se vê na internet: o que foi medido, o que é teoria e o que é história.</p></details>
+<details><summary>Custa alguma coisa?</summary><p>Não. O guia é grátis e aberto. Se você usar uma IA para tirar dúvidas, ela funciona pela sua conta, como em qualquer conversa.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
-<h2>Qual decisão você está olhando só pela metade?</h2>
-<p>O kit Dez Dimensões é grátis no inema.club, direto na internet.</p>
-<div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
-<p class="tresv"><a href="https://github.com/inematds/dez-dimensoes/blob/main/fisica.md" target="_blank" rel="noopener">O vídeo × a ciência</a><a href="https://github.com/inematds/dez-dimensoes/blob/main/metodo.md" target="_blank" rel="noopener">As 11 perguntas</a><a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">O kit no GitHub</a></p>
+<h2>Qual dimensão do vídeo você achava que era ciência?</h2>
+<p>O guia Dez Dimensões é grátis no inema.club, direto na internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar o pedido para a sua IA</a></div>
+<p class="tresv"><a href="#jeitos">As 11 dimensões</a><a href="https://github.com/inematds/dez-dimensoes/blob/main/fisica.md" target="_blank" rel="noopener">O vídeo × a ciência</a><a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">O projeto no GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Dez Dimensões · kit do INEMA</span>
+    <span>Dez Dimensões · guia do INEMA</span>
     <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
     <a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">GitHub</a>
   </nav>
