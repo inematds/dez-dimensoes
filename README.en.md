@@ -36,6 +36,21 @@ The project consists of text files (`fisica.md`, `pesquisa.md`) and a static HTM
 
 To check the page locally, open `guia/en/index.html` in your browser. To run the automated check against the INEMA standard, use `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ~/projetos/dez-dimensoes`.
 
+## What’s in the kit
+
+This kit helps you check all 11 dimensions in the video about "10 dimensions," one by one, and tell what’s backed by measurements, what’s an unproven theory, and what was made up. Here’s what you get:
+
+**The main pieces**
+
+- **[Ready-to-use prompt for your AI](README.en.md)**: asks your AI to explain any dimension you didn’t understand in no more than eight lines and say whether it’s backed by measurements, an unproven theory, or made up.
+- **[Table of all 11 dimensions (in Portuguese)](fisica.md)**: shows what the video says, whether it gets it right or wrong, and what science says for each dimension from 0 to 10.
+- **[The four mistakes explained (in Portuguese)](fisica.md)**: explains where the video goes wrong when it counts the dimensions, defines what a dimension is, and talks about time and the multiverse.
+
+**What else is included**
+
+- **[Research and sources (in Portuguese)](pesquisa.md)**: lists the links used in the research and marks which sources were read and which were consulted only through search result snippets.
+- **[Comparison of parallel universe ideas (in Portuguese)](pesquisa.md)**: compares three ideas about multiple universes, what each one claims, and where each stands scientifically.
+
 ## The process, from start to finish
 
 1. 🧠 **Source**: The third-party video was downloaded and transcribed with inemavox for local study only (outside the repository). Done.

@@ -36,6 +36,21 @@ El proyecto consta de archivos de texto (`fisica.md`, `pesquisa.md`) y una pági
 
 Para comprobar la página localmente, abre `guia/es/index.html` en el navegador. Para verificar automáticamente el cumplimiento del estándar INEMA, ejecuta `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ~/projetos/dez-dimensoes`.
 
+## Qué incluye el kit
+
+Este kit te ayuda a revisar, una por una, las 11 dimensiones del video de las "10 dimensiones" y distinguir lo que se midió, lo que es teoría sin comprobar y lo que se inventó. Para eso, recibes lo siguiente:
+
+**Los materiales principales**
+
+- **[Instrucción lista para tu IA](README.es.md)**: le pide a la IA que te explique, en un máximo de 8 líneas, la dimensión que no entendiste y te diga si lo que cuenta el video sobre ella se midió, es teoría o se inventó.
+- **[Tabla de las 11 dimensiones (en portugués)](fisica.md)**: muestra, de la 0 a la 10, qué dice el video, el sello que indica si es correcto o incorrecto y qué dice la ciencia.
+- **[Los 4 errores explicados (en portugués)](fisica.md)**: explica por qué el video se equivoca al contar las dimensiones, al usar la palabra dimensión y al hablar del tiempo y del multiverso.
+
+**Qué más incluye**
+
+- **[Investigación con fuentes (en portugués)](pesquisa.md)**: reúne los enlaces consultados e indica qué se leyó y qué salió solo del resumen de la búsqueda.
+- **[Comparación de los universos paralelos (en portugués)](pesquisa.md)**: compara tres ideas sobre la existencia de múltiples universos y explica qué afirma cada una y qué se sabe de ella en la ciencia.
+
 ## El proceso, de principio a fin
 
 1. 🧠 **Fuente**: el video de un tercero se descargó y transcribió con inemavox únicamente para su estudio local (fuera del repositorio). Hecho.

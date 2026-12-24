@@ -35,6 +35,21 @@ Sem programa nem dependências: o projeto é texto (`fisica.md`, `pesquisa.md`) 
 
 Conferir a página localmente: abra `guia/index.html` no navegador. Conferência automática do padrão INEMA: `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ~/projetos/dez-dimensoes`.
 
+## O que vem no kit
+
+Este kit serve para você checar, uma por uma, as 11 dimensões do vídeo das "10 dimensões" e separar o que foi medido, o que é teoria sem prova e o que é invenção. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Pedido pronto para a sua IA](README.md)**: pede à IA que explique, em até 8 linhas, a dimensão que você não entendeu e diga se é medida, teoria ou invenção.
+- **[Tabela das 11 dimensões](fisica.md)**: mostra, do 0 ao 10, o que o vídeo diz, o selo de certo ou errado e o que a ciência diz.
+- **[Os 4 erros explicados](fisica.md)**: explica por que o vídeo erra na conta, no sentido da palavra dimensão, no tempo e no multiverso.
+
+**O que vem junto**
+
+- **[Pesquisa com as fontes](pesquisa.md)**: reúne os links consultados e marca o que foi lido e o que veio só do resumo da busca.
+- **[Comparação dos universos paralelos](pesquisa.md)**: compara três ideias de muitos universos: o que cada uma afirma e em que pé está na ciência.
+
 ## O processo, do início ao fim
 
 1. 🧠 **Fonte**: vídeo de terceiro baixado e transcrito pelo inemavox, só para estudo local (fora do repositório). Feito.
