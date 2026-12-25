@@ -35,6 +35,13 @@ Sem programa nem dependências: o projeto é texto (`fisica.md`, `pesquisa.md`) 
 
 Conferir a página localmente: abra `guia/index.html` no navegador. Conferência automática do padrão INEMA: `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ~/projetos/dez-dimensoes`.
 
+## Quanto custa
+
+Ler não custa nada: o guia, a tabela e as fontes são gratuitos, sem conta e sem instalar nada. A IA é opcional: se quiser tirar dúvidas, você cola o pedido na IA de conversa que já usa, e isso conta no limite do seu plano. O kit não cobra por uso.
+
+- **🧠 IA:** Só se você quiser: explica, em até 8 linhas, a dimensão que ficou estranha. Cada pergunta conta no limite do plano da sua IA.
+- **⚙️ Programa, sem IA:** O guia e as animações rodam no seu navegador. A tabela e as fontes são texto aberto. Nada disso gasta IA.
+
 ## O que vem no kit
 
 Este kit serve para você checar, uma por uma, as 11 dimensões do vídeo das "10 dimensões" e separar o que foi medido, o que é teoria sem prova e o que é invenção. Para isso, você recebe:

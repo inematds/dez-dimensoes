@@ -36,6 +36,13 @@ The project consists of text files (`fisica.md`, `pesquisa.md`) and a static HTM
 
 To check the page locally, open `guia/en/index.html` in your browser. To run the automated check against the INEMA standard, use `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ~/projetos/dez-dimensoes`.
 
+## How much it costs
+
+Reading costs nothing: the guide, the table, and the sources are free, with no account to set up and nothing to install. AI is optional: if you want to ask questions, you paste the prompt into the AI chatbot you already use, and that counts toward your plan's limit. The kit doesn't charge for use.
+
+- **🧠 AI:** Only if you want it: it explains, in up to 8 lines, the dimension that seemed strange. Each question counts toward your AI plan's limit.
+- **⚙️ Software, no AI:** The guide and the animations run in your browser. The table and the sources are open text. None of this uses AI.
+
 ## What’s in the kit
 
 This kit helps you check all 11 dimensions in the video about "10 dimensions," one by one, and tell what’s backed by measurements, what’s an unproven theory, and what was made up. Here’s what you get:
